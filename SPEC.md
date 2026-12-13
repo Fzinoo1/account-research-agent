@@ -188,7 +188,7 @@ including tests that feed it deliberately bad drafts.
 ## Tooling
 
 Python 3.9+, `httpx`, `beautifulsoup4`, `anthropic`, `python-dotenv`. `pytest`, `ruff`.
-GitHub Actions runs ruff and pytest on 3.9 and 3.12.
+GitHub Actions runs ruff and pytest on 3.10 and 3.13 (3.9 is tested locally).
 
 ## Known limits (to be repeated in README)
 
