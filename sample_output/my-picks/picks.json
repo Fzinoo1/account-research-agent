@@ -1,0 +1,47 @@
+[
+  {
+    "company": "Anthropic",
+    "slug": "anthropic",
+    "replaces": "A",
+    "signal_ids": ["roles", "recruiting", "recent", "ats"],
+    "note": "Put the 17 recruiting roles in the subject and added the 207 roles posted in 30 days, so the question about who screens until those seats are filled follows from the facts.",
+    "subject": "17 recruiting roles, 718 openings",
+    "body": "Hi [first name],\nAnthropic has 718 open roles on Greenhouse, and 17 of them are in recruiting. 207 went live in the last 30 days.\nUntil those 17 seats are filled, who is doing the screening and scheduling? That's the work our AI takes on.\nWorth 15 minutes?\nFred"
+  },
+  {
+    "company": "Monzo",
+    "slug": "monzo",
+    "replaces": "A",
+    "signal_ids": ["recent", "roles", "loc-2", "loc-3", "loc-5"],
+    "note": "Turned 22 of 65 into 'a third of the board' and swapped the product description for a question about whether screening or scheduling slips first, so the reader answers about their own team.",
+    "subject": "22 new roles in a month",
+    "body": "Hi [first name],\n22 of Monzo's 65 open roles were posted in the last 30 days. That's a third of the board arriving at once, across London, Barcelona and Dublin.\nWhen hiring jumps like that, which slips first for your team: screening or scheduling? We build AI that handles both.\nHappy to show you.\nFred"
+  },
+  {
+    "company": "Ramp",
+    "slug": "ramp",
+    "replaces": "B",
+    "signal_ids": ["recruiting", "team-1", "ats"],
+    "note": "Narrowed the opening to the one Recruiting Coordinator opening beside 90 Sales roles, so the offer reads as help with scheduling before that hire starts.",
+    "subject": "Your Recruiting Coordinator opening",
+    "body": "Hi [first name],\nRamp is hiring a Recruiting Coordinator while 90 Sales roles sit open on Ashby. That usually means interview scheduling has become a job in itself.\nOur AI books the interviews and does first-pass screening against your criteria. Would it be useful to see it before you fill that role?\nFred"
+  },
+  {
+    "company": "Clay",
+    "slug": "clay",
+    "replaces": "C",
+    "signal_ids": ["roles", "recruiting", "team-1"],
+    "note": "Kept the five recruiter roles but tied the offer to the 10 GTM Sales roles, so it is about one team's hiring now rather than volume in general.",
+    "subject": "5 recruiter openings at Clay",
+    "body": "Hi [first name],\nClay has 57 open roles, and 5 of them are recruiters: Early Career, GTM and Ops among them.\nBuilding that team takes time. Meanwhile, would it help if screening and interview booking for the 10 GTM Sales roles didn't need a recruiter's hours? That's what our AI does.\nOpen to a quick look?\nFred"
+  },
+  {
+    "company": "Notion",
+    "slug": "notion",
+    "replaces": "A",
+    "signal_ids": ["recruiting", "team-1"],
+    "note": "Put Singapore and Tokyo in the subject and added the 69 Sales roles, so the offer is framed around new recruiters starting with a backlog.",
+    "subject": "GTM recruiters in Singapore and Tokyo",
+    "body": "Hi [first name],\nNotion is hiring GTM Recruiters in Singapore and Tokyo, with 69 Sales roles open.\nNew recruiters in new regions start with a backlog. Our AI screens applicants against your criteria and books interviews, so they don't have to clear it by hand.\nWould that be worth a short call?\nFred"
+  }
+]

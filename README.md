@@ -147,6 +147,21 @@ Note that the ranking reflects only what the public pages showed on the snapshot
 example, no dated funding news was found for most of the top accounts, so they lost timing
 points that a person with more context would give them.
 
+## My picks
+
+`sample_output/my-picks/` holds five of the generated emails as I rewrote them by hand, for
+Anthropic, Monzo, Ramp, Clay and Notion. Each file shows my version next to the generated
+email it replaces, with a one-line note on what I changed and why, and the quality check's
+result for both. My text is stored exactly as written in `picks.json`, with `[first name]`
+left as a placeholder.
+
+Four of the five pass. The Anthropic email fails one rule: "Worth 15 minutes?" contains the
+number 15, which is not in Anthropic's research. The check treats every number as a claim
+about the company, so a meeting length counts too. I have left the text as it is and kept
+the failure on record.
+
+To re-run the check on the picks: `python -m account_research picks`.
+
 ## Rules the tool follows
 
 - Public company web pages only. Before every request it reads `robots.txt` for that site
@@ -217,8 +232,9 @@ account_research/
   llm.py        optional Claude writer (claude-sonnet-5-5)
   qa.py         quality check
   pipeline.py   runs the steps and writes the output folder
+  picks.py      hand-edited emails beside the generated ones, with QA
 snapshots/      saved public pages for the 20 sample accounts
-sample_output/  ranked CSV, briefs, Claude and template drafts, QA report
+sample_output/  ranked CSV, briefs, Claude and template drafts, QA report, my-picks/
 tests/          pytest suite, runs offline
 ```
 

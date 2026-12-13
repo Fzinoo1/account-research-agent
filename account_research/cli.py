@@ -36,11 +36,26 @@ def main(argv=None) -> int:
     o.add_argument("--out", type=Path, default=Path("output"))
     o.add_argument("--llm", action="store_true")
 
+    k = sub.add_parser("picks", help="(offline) render hand-edited emails beside the "
+                                     "generated drafts and run QA on them")
+    k.add_argument("--snapshots", type=Path, default=Path("snapshots"))
+    k.add_argument("--folder", type=Path, default=Path("sample_output/my-picks"))
+
     sub.add_parser("rubric", help="print the scoring rubric as Markdown")
 
     a = p.parse_args(argv)
     if a.cmd == "rubric":
         sys.stdout.write(render_rubric())
+        return 0
+    if a.cmd == "picks":
+        from .picks import check_picks
+        from .research import research_all
+
+        research = {r.account.slug: r for r in research_all(a.snapshots)}
+        for pick, md, r in check_picks(a.folder, research):
+            (a.folder / f"{pick['slug']}.md").write_text(md)
+            status = "PASS" if r.passed else "FAIL: " + "; ".join(r.failures)
+            print(f"{pick['company']:<12} {r.word_count:>3} words  {status}")
         return 0
     if a.cmd == "fetch":
         from .fetch import Fetcher, snapshot_account
