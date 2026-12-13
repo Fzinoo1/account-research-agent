@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 52 words | signals: roles, team-1, recruiting | writer: claude-sonnet-5-5_
 
-**Subject:** 80 open roles at Supabase
+**Subject:** Screening 80 open roles
 
-Supabase lists 80 open roles on its job board, across 10 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Supabase has 80 postings on its public Ashby job board, 35 of them in Engineering. With one open talent role, who handles screening and interview scheduling across that volume? Our AI software screens applicants against role criteria and books interviews. Would a short call be useful?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 52 words | signals: loc-1, loc-count | writer: claude-sonnet-5-5_
 
-**Subject:** Engineering hiring at Supabase
+**Subject:** Hiring across 11 locations
 
-35 of the 80 open roles at Supabase are in Engineering. First screens for those roles often pull engineers away from their own work. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+44 of Supabase's open roles list Remote, Global, and postings cover 11 distinct locations. Our AI software screens applicants against each role's criteria and books interviews, which may help when candidates are spread out. Would it be worth comparing notes on how you handle this today?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 66 words | signals: news-1 | writer: template_
+_QA: PASS | 45 words | signals: ats, team-count, team-2 | writer: claude-sonnet-5-5_
 
-**Subject:** Hiring plans at Supabase
+**Subject:** Ashby and applicant screening
 
-Your site says: "We've raised $1 billion in funding, backed by some of the world's leading investors." News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+Supabase hires through Ashby, with postings across 10 teams. Our AI software screens applicants against role criteria and books the interviews. Is screening still manual for teams like Support, which has 10 open roles? Open to a short call?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 30 words | signals: recruiting, roles | writer: claude-sonnet-5-5_
 
-Supabase lists 80 open roles on its job board, across 10 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Supabase has one open talent role, a Talent Operations Coordinator, against 80 postings. I work on AI software that screens applicants against role criteria and books interviews. Open to connecting?

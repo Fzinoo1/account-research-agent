@@ -4,11 +4,11 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 52 words | signals: roles, team-1, ats | writer: claude-sonnet-5-5_
 
-**Subject:** 185 open roles at Ramp
+**Subject:** 185 open roles on Ashby
 
-Ramp lists 185 open roles on its job board, across 14 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Ramp has 185 postings on its Ashby job board, 90 of them in Sales. Screening that volume of applicants and booking interviews takes a lot of recruiter time. Our software screens applicants against role criteria and books the interviews. Would a short call be useful?
 
 [Your name]
 
@@ -24,16 +24,20 @@ _QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
 
 ## Email C
 
-_QA: PASS | 69 words | signals: news-1 | writer: template_
+_QA: PASS | 52 words | signals: recruiting | writer: claude-sonnet-5-5_
 
-**Subject:** Hiring plans at Ramp
+**Subject:** Recruiting team workload
 
-Your site says: "Ramp reaches a $44 billion valuation after raising $750 million to invest further in AI-powered financial operations." News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+Ramp has 7 open recruiting or talent roles, including Lead Recruiter | Design and Lead Recruiter | Executive. Until they are filled, screening and scheduling may sit with a small team. Our software screens applicants against role criteria and books interviews. Would a short call be worth your time?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 35 words | signals: roles, team-1, ats | writer: claude-sonnet-5-5_
 
-Ramp lists 185 open roles on its job board, across 14 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Ramp has 185 open roles on its Ashby board, 90 of them in Sales. I work on software that screens applicants against role criteria and books interviews. Happy to connect and share more if useful.
+
+## Writer log
+
+- Claude draft B failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: "Hiring after the $750 million raise Ramp's press page reports a $750 million raise at a $44 billion valuation. Your Ashby board shows postings across 14 teams and 8 locations. Our software screens applicants against role criteria and books interviews, which may help recruiters keep pace. Open to a short call?  [Your name]"

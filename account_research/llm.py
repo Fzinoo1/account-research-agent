@@ -84,7 +84,7 @@ def draft_with_claude(res: Research, client=None) -> Optional[List[Draft]]:
     client = client or make_client()
     response = client.beta.messages.create(
         model=MODEL,
-        max_tokens=4000,
+        max_tokens=8000,  # room for adaptive thinking plus four short drafts
         # No temperature: the user asked for the model default.
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
@@ -99,6 +99,8 @@ def draft_with_claude(res: Research, client=None) -> Optional[List[Draft]]:
         data = json.loads(text)
     except json.JSONDecodeError:
         return None
+    # Record the model that actually answered: a refusal fallback may route to another one.
+    writer = getattr(response, "model", None) or MODEL
     return [Draft(channel=d["channel"], variant=d["variant"], subject=d["subject"],
-                  body=d["body"].strip(), signal_ids=list(d["signal_ids"]), writer=MODEL)
+                  body=d["body"].strip(), signal_ids=list(d["signal_ids"]), writer=writer)
             for d in data.get("drafts", [])]

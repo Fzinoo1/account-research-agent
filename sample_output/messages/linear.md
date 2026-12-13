@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 46 words | signals: roles, team-1 | writer: claude-sonnet-5-5_
 
-**Subject:** 30 open roles at Linear
+**Subject:** Screening for 30 open roles
 
-Linear lists 30 open roles on its job board, across 3 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Linear has 30 open roles on its public Ashby job board, 16 of them in GTM. Our software screens applicants against the criteria for each role and books interviews with those who match. Would a short overview be useful?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 47 words | signals: loc-count, loc-1, loc-2, loc-3 | writer: claude-sonnet-5-5_
 
-**Subject:** GTM hiring at Linear
+**Subject:** Hiring across five locations
 
-16 of the 30 open roles at Linear are in GTM. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+Linear's open roles list 5 distinct locations, including North America, Europe and Singapore. Our software screens applicants against each role's criteria and books interviews, which may help when hiring is spread across regions. Is this something your team is looking at?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 60 words | signals: loc-count, loc-1, loc-2 | writer: template_
+_QA: PASS | 41 words | signals: ats, team-2 | writer: claude-sonnet-5-5_
 
-**Subject:** Hiring across 5 locations
+**Subject:** Product hiring on Ashby
 
-Linear's open roles span 5 locations, including North America and Europe. Hiring across sites means interviews across time zones and different local rules. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+Linear's careers page links to Ashby, and 13 of the open roles are in Product. Our software screens applicants against role criteria and books interviews with those who match. Would you like a short overview?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 32 words | signals: team-1, team-2, ats | writer: claude-sonnet-5-5_
 
-Linear lists 30 open roles on its job board, across 3 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Linear has 16 open GTM roles and 13 in Product on its Ashby job board. We build software that screens applicants against role criteria and books interviews. Open to a short conversation?

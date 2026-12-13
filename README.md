@@ -54,8 +54,8 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 
-# Offline: rebuild the sample output from the saved snapshots. No network, no key.
-python -m account_research run --snapshots snapshots --out sample_output
+# Offline: build briefs and template drafts from the saved snapshots. No network, no key.
+python -m account_research run --snapshots snapshots --out output
 
 # Online: research one company from scratch.
 python -m account_research one --name "Example Ltd" --website https://example.com
@@ -81,7 +81,12 @@ and add `--llm` to `run` or `one`. The tool then calls `claude-sonnet-5-5` with 
 account's extracted signals (never the raw pages) and does not set a temperature. It turns on
 the API's server-side refusal fallback, so a declined request is retried on another model.
 Every draft Claude returns still goes through the same quality check. A draft that fails is
-replaced by the template draft, and the reason is written to the messages file.
+replaced by the template draft, and the messages file records why, with the rejected text.
+Each draft is labelled with the writer that produced it: the model that answered, or
+`template`. With `--llm`, the template drafts are also written to `messages_template/` so the
+two can be compared.
+
+Claude's drafts change from run to run, so an `--llm` run cannot be reproduced exactly.
 
 ## Sample output
 
@@ -90,11 +95,22 @@ snapshots of their public pages taken on 2026-12-13 (kept in `snapshots/`):
 
 - `accounts_ranked.csv`: the ranked account list
 - `briefs/`: one brief per company
-- `messages/`: three emails and a LinkedIn note per company, each with its QA result
+- `messages/`: three emails and a LinkedIn note per company, drafted by `claude-sonnet-5-5`,
+  each with its QA result
+- `messages_template/`: the template writer's drafts for the same accounts, for comparison
+- `drafts.json`: the text of every draft in `messages/`, with its writer and the writer log
 - `qa_report.json`: every QA result; `research.json`: every signal and score line
 
-All 80 drafts pass the quality check. The drafts were written by the template writer, not by
-Claude, so the sample can be rebuilt exactly with no key (a test checks this).
+Claude wrote 72 of the 80 drafts in `messages/`. The other 8 failed the quality check and
+were replaced by the template draft: 4 for Stripe, 2 for Writer, and 1 each for Ramp and
+Airwallex. The rejected text is shown at the end of each company's messages file. All 80
+drafts in `messages/` and all 80 in `messages_template/` pass the check.
+
+The tests cover both sets without a network or key. The template drafts, briefs, ranking and
+research must match what the offline pipeline produces, byte for byte. The Claude drafts
+cannot be regenerated offline, so the tests load them from `drafts.json`, run the quality
+check on each one against research rebuilt from the snapshots, and confirm the Markdown files
+show exactly those drafts.
 
 How the 20 were chosen: the tool was run on 44 candidates. 17 of the 20 are companies whose
 careers pages link to a readable Greenhouse or Ashby board. Stripe, Retool and Airwallex are
@@ -177,6 +193,13 @@ points that a person with more context would give them.
 - **The quality check is mechanical.** It catches missing facts, unsupported numbers, wrong
   vendor or round names, length and banned phrases. It cannot judge tone, and a sentence
   can still be misleading without breaking a rule. A person still needs to read every draft.
+- **The quality check also rejects some good drafts.** It matches the research word for word,
+  so a fair paraphrase can fail. Of the 8 Claude drafts it rejected in the sample, several
+  stated a real fact in different words ("four locations" for "4", "$200M" for "$200
+  million"). Two Stripe drafts also failed the funding rule, only because "first-round screening"
+  contains the word "round". One Airwallex draft failed for "unlock", a word taken from
+  Airwallex's own news. The check is built to reject in doubt, so these drafts fall back to
+  the template rather than going out unchecked.
 
 ## Project layout
 
@@ -188,11 +211,11 @@ account_research/
   score.py      rubric (RUBRIC.md is generated from it)
   brief.py      one-page brief, buyer roles, pain, questions
   messages.py   template writer
-  llm.py        optional Claude writer
+  llm.py        optional Claude writer (claude-sonnet-5-5)
   qa.py         quality check
   pipeline.py   runs the steps and writes the output folder
 snapshots/      saved public pages for the 20 sample accounts
-sample_output/  ranked CSV, briefs, messages, QA report
+sample_output/  ranked CSV, briefs, Claude and template drafts, QA report
 tests/          pytest suite, runs offline
 ```
 

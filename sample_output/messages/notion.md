@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 45 words | signals: recruiting | writer: claude-sonnet-5-5_
 
-**Subject:** 172 open roles at Notion
+**Subject:** Recruiting roles at Notion
 
-Notion lists 172 open roles on its job board, across 15 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Notion has 11 open recruiting or talent roles, including GTM Recruiters in Singapore and Tokyo. Our software screens applicants against role criteria and books interviews, which could ease the load on that hiring. Would a short call be useful?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 50 words | signals: roles, team-count, ats | writer: claude-sonnet-5-5_
 
-**Subject:** Sales hiring at Notion
+**Subject:** 172 open roles on Ashby
 
-69 of the 172 open roles at Notion are in Sales. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+Notion's public Ashby job board lists 172 open roles across 15 teams. Each team is likely to screen against different criteria. Our software screens applicants against role criteria and books interviews. Would it be worth a short call to see how it works?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 58 words | signals: recruiting | writer: template_
+_QA: PASS | 43 words | signals: loc-count, loc-2, loc-3, loc-5 | writer: claude-sonnet-5-5_
 
-**Subject:** Notion talent team
+**Subject:** Hiring across 11 locations
 
-Notion lists 11 open recruiting or talent roles of its own. Growing the talent team usually means the current recruiters are stretched. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+Notion's open roles list 11 distinct locations, including Dublin, Tokyo and Singapore. Screening and scheduling across that spread takes effort. We screen applicants against role criteria and book interviews. Would a short call be worth your time?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 35 words | signals: team-1, ats | writer: claude-sonnet-5-5_
 
-Notion lists 172 open roles on its job board, across 15 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Notion has 69 open roles in Sales on its Ashby board. I work with software that screens applicants against role criteria and books interviews. Happy to share how it works if that would be useful.

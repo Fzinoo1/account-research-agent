@@ -1,0 +1,1078 @@
+[
+  {
+    "company": "Anthropic",
+    "slug": "anthropic",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "17 recruiting roles open",
+        "body": "Anthropic has 17 open recruiting or talent roles, including Business Recruiter, London. With 718 postings live on Greenhouse, I wonder how much applicant screening and interview scheduling sits with that team. We make software that screens applicants against role criteria and books interviews. Worth a short call? [Your name]",
+        "signal_ids": [
+          "recruiting",
+          "roles",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "207 postings in 30 days",
+        "body": "207 of Anthropic's 718 dated postings were first published between 13 November and 13 December 2026. That pace means a lot of applications to screen. Our software screens applicants against role criteria and books interviews, so recruiters can spend their time on conversations. Open to a short call to see if it fits your Greenhouse setup? [Your name]",
+        "signal_ids": [
+          "recent",
+          "roles",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Screening across 19 teams",
+        "body": "Anthropic has 148 open roles in Sales and 80 in Applied AI. Hiring across 19 teams and 36 locations means screening criteria differ by role. Our software screens applicants against each role's criteria and books interviews. Would it be useful to see how it works alongside Greenhouse? [Your name]",
+        "signal_ids": [
+          "team-1",
+          "team-2",
+          "team-count",
+          "loc-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Anthropic has 53 open roles listing London, UK, alongside 505 in San Francisco, CA. I sell software that screens applicants against role criteria and books interviews. Happy to share how it works with Greenhouse if useful.",
+        "signal_ids": [
+          "loc-5",
+          "loc-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Figma",
+    "slug": "figma",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "47 open Sales roles at Figma",
+        "body": "Figma has 47 open roles in Sales on its Greenhouse board, within 147 postings in total. Screening applicants against role criteria and booking interviews for that volume takes a lot of recruiter time. We make AI recruiting software that does both. Would it be useful to see how it could work alongside Greenhouse?\n\n[Your name]",
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Recruiting capacity at Figma",
+        "body": "Figma has 5 open recruiting or talent roles, including a Manager, Recruiting in London. Meanwhile the board lists 147 open postings. Our AI recruiting software screens applicants against role criteria and books interviews, which may take some early-stage work off the team. Worth a short conversation?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "36 new postings in 30 days",
+        "body": "36 of Figma's 147 dated postings were first published between 13 November and 13 December 2026. That is a steady flow of new roles across 13 teams. Our AI recruiting software screens applicants against role criteria and books interviews. Open to a look at how it could fit with your Greenhouse setup?\n\n[Your name]",
+        "signal_ids": [
+          "recent",
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Figma's Greenhouse board lists open roles in 12 locations, including San Francisco, New York and London. We make AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share more.",
+        "signal_ids": [
+          "loc-count",
+          "loc-1",
+          "loc-2",
+          "loc-4"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Ramp",
+    "slug": "ramp",
+    "log": [
+      "Claude draft B failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: \"Hiring after the $750 million raise Ramp's press page reports a $750 million raise at a $44 billion valuation. Your Ashby board shows postings across 14 teams and 8 locations. Our software screens applicants against role criteria and books interviews, which may help recruiters keep pace. Open to a short call?  [Your name]\""
+    ],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "185 open roles on Ashby",
+        "body": "Ramp has 185 postings on its Ashby job board, 90 of them in Sales. Screening that volume of applicants and booking interviews takes a lot of recruiter time. Our software screens applicants against role criteria and books the interviews. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Sales hiring at Ramp",
+        "body": "90 of the 185 open roles at Ramp are in Sales. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?\n\n[Your name]",
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Recruiting team workload",
+        "body": "Ramp has 7 open recruiting or talent roles, including Lead Recruiter | Design and Lead Recruiter | Executive. Until they are filled, screening and scheduling may sit with a small team. Our software screens applicants against role criteria and books interviews. Would a short call be worth your time?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Ramp has 185 open roles on its Ashby board, 90 of them in Sales. I work on software that screens applicants against role criteria and books interviews. Happy to connect and share more if useful.",
+        "signal_ids": [
+          "roles",
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Mistral AI",
+    "slug": "mistral-ai",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Recruiting team workload",
+        "body": "Mistral AI has 14 open recruiting or talent roles, including Recruiting Coordinator and Recruiting Operations Manager. Our software screens applicants against role criteria and books interviews, which may take some pressure off a team hiring across 291 postings. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Screening across 291 roles",
+        "body": "Mistral AI has 291 open roles on its public Ashby job board, spread across 10 teams. Our software screens applicants against role criteria and books interviews. If screening volume is a pressure point, I can show how it works. Would a short call suit?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "ats",
+          "team-count"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Solutions hiring volume",
+        "body": "101 of Mistral AI's open roles are in Solutions, the largest team on its job board. Our software screens applicants against role criteria and books interviews, which could help when hiring runs across 23 locations. Would it be worth a short call?\n\n[Your name]",
+        "signal_ids": [
+          "team-1",
+          "loc-count"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Mistral AI's postings list 23 distinct locations, with 172 roles in Paris. We build software that screens applicants against role criteria and books interviews. Open to connecting?",
+        "signal_ids": [
+          "loc-count",
+          "loc-1"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "OpenAI",
+    "slug": "openai",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening across 904 open roles",
+        "body": "OpenAI has 904 postings on its public Ashby job board, spread across 32 teams. Our AI recruiting software screens applicants against each role's criteria and books interviews, which may ease the load on a recruiting team handling that spread. Would a short call next week be worth your time?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Go To Market and Applied AI hiring",
+        "body": "OpenAI lists 237 open roles in Go To Market and 124 in Applied AI. Those two teams will draw very different applicants. Our software screens applicants against the criteria set for each role and books interviews. Would a short conversation about how it could fit be useful?\n\n[Your name]",
+        "signal_ids": [
+          "team-1",
+          "team-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring across 24 locations",
+        "body": "OpenAI's postings list 24 distinct locations, including London, Singapore and Tokyo. Our AI recruiting software screens applicants against role criteria and books interviews, which can help when hiring runs across several places. Your board also shows 24 recruiting or talent roles open. Worth a brief call?\n\n[Your name]",
+        "signal_ids": [
+          "loc-count",
+          "loc-2",
+          "loc-4",
+          "loc-5",
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "OpenAI has 24 open recruiting or talent roles on its Ashby board. I work with AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share how it works.",
+        "signal_ids": [
+          "recruiting",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Sierra",
+    "slug": "sierra",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening 201 open roles",
+        "body": "Sierra has 201 postings on its public Ashby job board, across 11 teams. We build AI recruiting software that screens applicants against role criteria and books interviews. It may ease the screening and scheduling work at that scale. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Recruiting roles at Sierra",
+        "body": "Sierra has 5 open recruiting or talent roles, including Recruiter (Contract) and Recruiting Operations Specialist. Our software screens applicants against role criteria and books interviews, which could take some load off while those hires land. Open to a short conversation?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring across 15 locations",
+        "body": "Sierra's postings list 15 distinct locations, with 101 roles in San Francisco and 34 in London. Our AI recruiting software screens applicants against role criteria and books interviews, so each location's roles get the same first-pass checks. Would a short call to see if it fits be useful?\n\n[Your name]",
+        "signal_ids": [
+          "loc-count",
+          "loc-1",
+          "loc-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Sierra has 53 open roles in Sales and 50 in Engineering on Ashby. I sell AI recruiting software that screens applicants against role criteria and books interviews. Happy to share how it works if useful.",
+        "signal_ids": [
+          "team-1",
+          "team-2",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Scale AI",
+    "slug": "scale-ai",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening across 162 open roles",
+        "body": "Scale AI has 162 postings on its public Greenhouse job board, 146 of them in Corporate. I sell AI recruiting software that screens applicants against role criteria and books interviews. Would a short call be useful to see if it could ease the screening and scheduling load on your recruiting team?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "18 new postings in 30 days",
+        "body": "18 of Scale AI's 162 dated postings were first published between 13 November and 13 December 2026. I sell AI recruiting software that screens applicants against role criteria and books interviews. Could I show you how it might help your team keep pace with new roles opened on Greenhouse?\n\n[Your name]",
+        "signal_ids": [
+          "recent",
+          "roles",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Recruiting capacity across 27 locations",
+        "body": "Scale AI has one open recruiting role, a Growth Recruiter, High Volume, on contract, alongside 162 postings across 27 locations. Our AI software screens applicants against role criteria and books interviews. Is screening volume something you are looking to cover? Happy to share how it works.\n\n[Your name]",
+        "signal_ids": [
+          "recruiting",
+          "roles",
+          "loc-count"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Scale AI has open roles in 27 locations, with 79 in San Francisco and 63 in New York. I sell AI recruiting software that screens applicants and books interviews. Open to connecting?",
+        "signal_ids": [
+          "loc-count",
+          "loc-1",
+          "loc-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Supabase",
+    "slug": "supabase",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening 80 open roles",
+        "body": "Supabase has 80 postings on its public Ashby job board, 35 of them in Engineering. With one open talent role, who handles screening and interview scheduling across that volume? Our AI software screens applicants against role criteria and books interviews. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-1",
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Hiring across 11 locations",
+        "body": "44 of Supabase's open roles list Remote, Global, and postings cover 11 distinct locations. Our AI software screens applicants against each role's criteria and books interviews, which may help when candidates are spread out. Would it be worth comparing notes on how you handle this today?\n\n[Your name]",
+        "signal_ids": [
+          "loc-1",
+          "loc-count"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Ashby and applicant screening",
+        "body": "Supabase hires through Ashby, with postings across 10 teams. Our AI software screens applicants against role criteria and books the interviews. Is screening still manual for teams like Support, which has 10 open roles? Open to a short call?\n\n[Your name]",
+        "signal_ids": [
+          "ats",
+          "team-count",
+          "team-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Supabase has one open talent role, a Talent Operations Coordinator, against 80 postings. I work on AI software that screens applicants against role criteria and books interviews. Open to connecting?",
+        "signal_ids": [
+          "recruiting",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Vercel",
+    "slug": "vercel",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening 77 open roles",
+        "body": "Vercel has 77 open roles on Greenhouse across 18 teams. With 3 recruiting or talent roles also open, applicant review may be stretched. Our software screens applicants against role criteria and books interviews. Would a short call be useful to see if it fits?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Recent hiring volume",
+        "body": "11 of Vercel's 77 dated postings were first published between 13 November and 13 December. Engineering has 15 open roles and Account Executive has 13. Our software screens applicants against each role's criteria and books the interviews. Open to a short call to see if it would help?\n\n[Your name]",
+        "signal_ids": [
+          "recent",
+          "roles",
+          "team-1",
+          "team-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Recruiting team workload",
+        "body": "Vercel has 3 open recruiting or talent roles, including a Senior Recruiter and a Recruiting Coordinator (Contract). Postings also cover 11 locations. Our software screens applicants against role criteria and books interviews, which may ease early stage workload. Worth a short conversation?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting",
+          "loc-count"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Vercel's Greenhouse board lists 23 open roles in hybrid San Francisco, among 11 locations overall. I sell software that screens applicants against role criteria and books interviews. Happy to connect if that is relevant to your hiring.",
+        "signal_ids": [
+          "loc-1",
+          "loc-count"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Cohere",
+    "slug": "cohere",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "117 open roles on Ashby",
+        "body": "Cohere's Ashby board lists 117 open roles across 11 teams. That is a lot of applicant screening and interview scheduling to run at once. We build AI recruiting software that screens applicants against role criteria and books interviews. Would it be useful to see how that could sit alongside Ashby?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "34 open Revenue roles",
+        "body": "Cohere has 34 open roles in Revenue, the most of any team on your Ashby board. Screening that volume against role criteria and scheduling interviews takes recruiter time. Our software does both: it screens applicants against the criteria and books the interviews. Worth a short conversation on whether it fits how you hire?\n\n[Your name]",
+        "signal_ids": [
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Recruiting capacity at Cohere",
+        "body": "Cohere has 5 open recruiting or talent roles, including Talent Partner, G&A and Direct Strategic Sourcing Lead. Until those are filled, screening and scheduling still need doing. Our AI software screens applicants against role criteria and books interviews. Open to a short look at whether it could help in the meantime?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Cohere's postings list 27 distinct locations, including Toronto, London and Ottawa. We make AI software that screens applicants against role criteria and books interviews. Open to connecting?",
+        "signal_ids": [
+          "loc-count",
+          "loc-2",
+          "loc-4",
+          "loc-5"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Notion",
+    "slug": "notion",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Recruiting roles at Notion",
+        "body": "Notion has 11 open recruiting or talent roles, including GTM Recruiters in Singapore and Tokyo. Our software screens applicants against role criteria and books interviews, which could ease the load on that hiring. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "172 open roles on Ashby",
+        "body": "Notion's public Ashby job board lists 172 open roles across 15 teams. Each team is likely to screen against different criteria. Our software screens applicants against role criteria and books interviews. Would it be worth a short call to see how it works?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring across 11 locations",
+        "body": "Notion's open roles list 11 distinct locations, including Dublin, Tokyo and Singapore. Screening and scheduling across that spread takes effort. We screen applicants against role criteria and book interviews. Would a short call be worth your time?\n\n[Your name]",
+        "signal_ids": [
+          "loc-count",
+          "loc-2",
+          "loc-3",
+          "loc-5"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Notion has 69 open roles in Sales on its Ashby board. I work with software that screens applicants against role criteria and books interviews. Happy to share how it works if that would be useful.",
+        "signal_ids": [
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Clay",
+    "slug": "clay",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening 57 open roles",
+        "body": "Clay has 57 open roles on its Ashby board, across 10 teams. Five of them are recruiting roles, so I wondered how much screening and scheduling the team handles. We make AI recruiting software that screens applicants against role criteria and books interviews. Would it be useful to see how it works?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats",
+          "recruiting"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Hiring across three locations",
+        "body": "Clay's Ashby board lists 36 roles in New York, 16 in San Francisco and 5 in London. Hiring across three locations means a lot of screening and interview scheduling. Our AI recruiting software screens applicants against role criteria and books the interviews. Open to a short call?\n\n[Your name]",
+        "signal_ids": [
+          "loc-count",
+          "loc-1",
+          "loc-2",
+          "loc-3",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring alongside new funding",
+        "body": "Clay says it recently raised $115M at a $7.1B valuation. Its Ashby board shows 10 open roles in GTM Sales and 10 in Engineering. Our AI recruiting software screens applicants against role criteria and books interviews. Would it help to see it on one of those roles?\n\n[Your name]",
+        "signal_ids": [
+          "news-1",
+          "team-1",
+          "team-2",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Clay has 7 open roles in CX and 7 in GTM Ops on its Ashby board. I sell AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share more if useful.",
+        "signal_ids": [
+          "team-4",
+          "team-5",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Monzo",
+    "slug": "monzo",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "65 open roles at Monzo",
+        "body": "Monzo has 65 postings on its public Greenhouse job board, across Tech, Business and Operations. That is a lot of applications to read and interviews to schedule. We make AI recruiting software that screens applicants against the criteria for each role and books interviews with those who fit. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-1",
+          "team-2",
+          "team-3",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "22 new postings in 30 days",
+        "body": "22 of Monzo's 65 dated postings were first published between 13 November and 13 December 2026. Our AI recruiting software screens applicants against the criteria for each role and books interviews with those who match. That may help while hiring is moving at this pace. Open to a short call?\n\n[Your name]",
+        "signal_ids": [
+          "recent",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring across 7 locations",
+        "body": "Monzo's postings list 7 distinct locations, including London, Barcelona and Dublin. Hiring in several places means many applicant pools to screen and many interview diaries to coordinate. We make AI recruiting software that screens applicants against role criteria and books interviews. Would it be worth a short conversation?\n\n[Your name]",
+        "signal_ids": [
+          "loc-count",
+          "loc-2",
+          "loc-3",
+          "loc-5"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Monzo has 36 open roles in Tech on its Greenhouse job board. I work with AI recruiting software that screens applicants against role criteria and books interviews. Would you be open to connecting?",
+        "signal_ids": [
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Runway",
+    "slug": "runway",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Hiring across 11 teams",
+        "body": "Runway has 39 open roles on Ashby across 11 teams. Each role needs applicants screened against its own criteria. Our software screens applicants against the criteria you set and books interviews with those who fit. Would it be worth a short conversation about how your team handles screening today?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Recruiting capacity",
+        "body": "Runway has one open recruiting role, a Recruiting Coordinator, against 39 open roles in total. Our software screens applicants against role criteria and books interviews, which may take some first-pass and scheduling work off the recruiting team. Open to a short call to see if it fits?\n\n[Your name]",
+        "signal_ids": [
+          "recruiting",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Remote applicant screening",
+        "body": "31 of Runway's open roles list Remote as a location. Our software screens applicants against role criteria and books interviews, so candidates in different places go through one consistent process. Could I send a short overview?\n\n[Your name]",
+        "signal_ids": [
+          "loc-1",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Runway has 8 open roles in Commercial and 7 in Customer Experience. I work on AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share how it works if useful.",
+        "signal_ids": [
+          "team-1",
+          "team-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Replit",
+    "slug": "replit",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening for 36 open roles",
+        "body": "Replit has 36 open roles on its public Ashby board, 19 of them in Engineering. Screening that many applicants takes recruiter time. Our software screens applicants against the criteria you set for each role and books interviews with those who fit. Would a short call be worth it to see how it could work alongside Ashby?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-1",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Screening across 6 teams",
+        "body": "Replit's Ashby board shows postings across 6 teams and 6 locations, including Foster City, Japan and the UK. Each team will have its own role criteria. Our software screens applicants against those criteria and books interviews with the ones who fit. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "team-count",
+          "loc-count",
+          "loc-1",
+          "loc-2",
+          "loc-3"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring after the funding round",
+        "body": "Replit was reported as valued at $3 billion after a new funding round, and the Ashby board now lists 36 open roles. Our software screens applicants against role criteria and books interviews, which may help your recruiters keep pace. Would you be open to a short conversation?\n\n[Your name]",
+        "signal_ids": [
+          "news-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Replit's public Ashby board lists 36 open roles. I work on AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect if that is relevant to your hiring.",
+        "signal_ids": [
+          "ats",
+          "roles"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Writer",
+    "slug": "writer",
+    "log": [
+      "Claude draft B failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: \"Hiring across four locations Writer's postings list four locations: San Francisco, London, New York City and Chicago. With 19 roles in San Francisco and 14 in London, interview scheduling can add up. Our software screens applicants against role criteria and books interviews for those who match. Open to a short call to see if it fits?  [Your name]\"",
+      "Claude draft C failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: \"Screening applicants at Writer Writer's newsroom lists a $200M raise at a $1.9B valuation. Hiring at pace can mean a lot of applicants to review, and the Ashby board shows 49 open roles. Our software screens applicants against role criteria and books interviews. Would a short conversation be useful?  [Your name]\""
+    ],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "49 open roles on Ashby",
+        "body": "Writer has 49 open roles on its Ashby job board, across 6 teams. Screening applicants against the criteria for each role takes recruiter time. Our software does that screening and books interviews with the applicants who match. Would it be useful to see how it could work alongside Ashby?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-count",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Delivery & customer success hiring at Writer",
+        "body": "16 of the 49 open roles at Writer are in Delivery & customer success. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?\n\n[Your name]",
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring plans at Writer",
+        "body": "Your site says: \"Generative AI startup WRITER raises $200M at a $1.9B valuation\". News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.\n\n[Your name]",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Writer has 16 open roles in Delivery & customer success and 10 in Sales. I sell software that screens applicants against role criteria and books interviews. Would a short chat be useful?",
+        "signal_ids": [
+          "team-1",
+          "team-3"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Linear",
+    "slug": "linear",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Screening for 30 open roles",
+        "body": "Linear has 30 open roles on its public Ashby job board, 16 of them in GTM. Our software screens applicants against the criteria for each role and books interviews with those who match. Would a short overview be useful?\n\n[Your name]",
+        "signal_ids": [
+          "roles",
+          "team-1"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Hiring across five locations",
+        "body": "Linear's open roles list 5 distinct locations, including North America, Europe and Singapore. Our software screens applicants against each role's criteria and books interviews, which may help when hiring is spread across regions. Is this something your team is looking at?\n\n[Your name]",
+        "signal_ids": [
+          "loc-count",
+          "loc-1",
+          "loc-2",
+          "loc-3"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Product hiring on Ashby",
+        "body": "Linear's careers page links to Ashby, and 13 of the open roles are in Product. Our software screens applicants against role criteria and books interviews with those who match. Would you like a short overview?\n\n[Your name]",
+        "signal_ids": [
+          "ats",
+          "team-2"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Linear has 16 open GTM roles and 13 in Product on its Ashby job board. We build software that screens applicants against role criteria and books interviews. Open to a short conversation?",
+        "signal_ids": [
+          "team-1",
+          "team-2",
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Airwallex",
+    "slug": "airwallex",
+    "log": [
+      "Claude draft C failed QA (style: hype word 'unlock'); used template draft. Rejected text: \"Hiring around the Paynuri deal Airwallex acquired Paynuri in January to unlock global opportunities for Korean businesses. Expanding into a market can mean hiring across several locations. Our AI recruiting software screens applicants against role criteria and books interviews. Could I show you how it works for a team handling that kind of spread?  [Your name]\""
+    ],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Hiring after the Series H",
+        "body": "Airwallex announced a $320 million Series H at an $11 billion valuation in June. Growth like that can mean many roles opening at once. We make AI recruiting software that screens applicants against role criteria and books interviews, so recruiters spend less time on the first pass. Would a short call be useful?\n\n[Your name]",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Specialist hiring after Leapfin",
+        "body": "Airwallex acquired Leapfin in June to automate revenue recognition and reconciliation for global finance teams. An acquisition like that can add specialist hiring needs. Our AI recruiting software screens applicants against role criteria and books interviews. Worth a quick conversation about how your recruiters handle that first screen?\n\n[Your name]",
+        "signal_ids": [
+          "news-3"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "After the news at Airwallex",
+        "body": "Your site says: \"Airwallex acquires Leapfin to automate revenue recognition and reconciliation, helping global finance teams close the books faster.\" News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.\n\n[Your name]",
+        "signal_ids": [
+          "news-3"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Airwallex raised a $320 million Series H in June. I work with AI recruiting software that screens applicants against role criteria and books interviews. Open to connecting to swap notes on how your team handles screening?",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  },
+  {
+    "company": "Stripe",
+    "slug": "stripe",
+    "log": [
+      "Claude draft A failed QA (generic: no account-specific fact from the research appears in the text); used template draft. Rejected text: \"Applicant screening at Stripe Stripe has published its 2025 annual letter. If hiring features in your plans, our software screens applicants against role criteria and books interviews, so recruiters start from a shortlist. Would a short walkthrough be useful?  [Your name]\"",
+      "Claude draft B failed QA (generic: no account-specific fact from the research appears in the text; unsupported: mentions funding, but the research found no funding news); used template draft. Rejected text: \"First-round screening Stripe has announced a tender offer for current and former employees. Whenever roles open, someone has to review the applications. Our software checks applicants against role criteria and books interviews for those who fit. Is first-round screening something your team is looking at?  [Your name]\"",
+      "Claude draft C failed QA (generic: no account-specific fact from the research appears in the text; unsupported: mentions funding, but the research found no funding news); used template draft. Rejected text: \"Who owns screening? Stripe's recent newsroom update covers an annual letter and a tender offer. I sell AI recruiting software that screens applicants against role criteria and books interviews. Who on your side owns first-round screening, and would a brief chat be worthwhile?  [Your name]\"",
+      "Claude draft note failed QA (generic: no account-specific fact from the research appears in the text); used template draft. Rejected text: \"Stripe recently published its 2025 annual letter and announced a tender offer for employees. I work on recruiting software that screens applicants against role criteria and books interviews. Happy to connect if that is relevant to your work.\""
+    ],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Hiring plans at Stripe",
+        "body": "Your site says: \"Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former employees\". News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?\n\n[Your name]",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Hiring plans at Stripe",
+        "body": "Your site says: \"Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former employees\". News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Open to a short call to compare notes?\n\n[Your name]",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "Hiring plans at Stripe",
+        "body": "Your site says: \"Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former employees\". News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.\n\n[Your name]",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Your site says: \"Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former employees\". I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.",
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      }
+    ]
+  },
+  {
+    "company": "Retool",
+    "slug": "retool",
+    "log": [],
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "subject": "Applicant screening alongside Gem",
+        "body": "Retool's careers page links to a job listing hosted on Gem. We build software that screens applicants against the role criteria and books interviews for those who fit. Would it be useful to see how that could work alongside Gem?\n\n[Your name]",
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "subject": "Interview booking for Retool roles",
+        "body": "Retool lists its roles through a Gem-hosted jobs page, linked from the careers page. Our software checks each applicant against the criteria for the role, then books interviews with those who match. If screening or scheduling is done by hand today, would a short call be worth your time?\n\n[Your name]",
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "subject": "A question on your hiring process",
+        "body": "Retool's careers page sends applicants to a job posting on Gem. Once applications arrive, how do you screen them against the role criteria? We make software that does that step and books interviews. If it is of interest, I can share how it works.\n\n[Your name]",
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "subject": "",
+        "body": "Retool's careers page links to a job listing on Gem. I work on software that screens applicants against role criteria and books interviews. Open to a short conversation about how it could fit with your hiring process?",
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "claude-sonnet-5-5"
+      }
+    ]
+  }
+]

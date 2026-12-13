@@ -148,8 +148,11 @@ Two writers share one interface:
 - **Template writer** (default, offline, deterministic): fills plain templates from Signals.
 - **Claude writer** (when `ANTHROPIC_API_KEY` is set in `.env` and `--llm` is passed): calls
   `claude-sonnet-5-5` with the account's Signals and asks for JSON drafts that cite Signal ids.
-  No temperature is set. The API's server-side refusal fallback is turned on. Output still goes through the same QA, and any draft that fails is
-  replaced by the template draft and the failure is logged.
+  No temperature is set. The API's server-side refusal fallback is turned on. Output still
+  goes through the same QA, and any draft that fails is replaced by the template draft; the
+  failure and the rejected text are logged. Each draft records its writer (the model that
+  answered, or `template`). With `--llm` the template drafts are also written to
+  `messages_template/` for comparison.
 
 ### 6. Quality check (`qa.py`)
 
@@ -175,7 +178,11 @@ including tests that feed it deliberately bad drafts.
 - `accounts_ranked.csv`: rank, company, grade, total, fit, timing, open roles, top teams,
   ATS, top reason
 - `briefs/<slug>.md`: 20 briefs
-- `messages/<slug>.md`: drafts with QA status for each
+- `messages/<slug>.md`: drafts with QA status for each (in the committed sample, written by
+  the Claude writer)
+- `messages_template/<slug>.md`: the template drafts, written only with `--llm`
+- `drafts.json`: the text of every draft in `messages/`, so tests can re-run QA on Claude's
+  drafts offline
 - `qa_report.json`: every check result
 
 ## Offline mode and tests

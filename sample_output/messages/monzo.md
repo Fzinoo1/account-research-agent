@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 61 words | signals: roles, team-1, team-2, team-3, ats | writer: claude-sonnet-5-5_
 
 **Subject:** 65 open roles at Monzo
 
-Monzo lists 65 open roles on its job board, across 3 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Monzo has 65 postings on its public Greenhouse job board, across Tech, Business and Operations. That is a lot of applications to read and interviews to schedule. We make AI recruiting software that screens applicants against the criteria for each role and books interviews with those who fit. Would a short call be useful?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 58 words | signals: recent, roles | writer: claude-sonnet-5-5_
 
-**Subject:** Tech hiring at Monzo
+**Subject:** 22 new postings in 30 days
 
-36 of the 65 open roles at Monzo are in Tech. First screens for those roles often pull engineers away from their own work. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Greenhouse today? Open to a short call to compare notes?
+22 of Monzo's 65 dated postings were first published between 13 November and 13 December 2026. Our AI recruiting software screens applicants against the criteria for each role and books interviews with those who match. That may help while hiring is moving at this pace. Open to a short call?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 58 words | signals: recent | writer: template_
+_QA: PASS | 54 words | signals: loc-count, loc-2, loc-3, loc-5 | writer: claude-sonnet-5-5_
 
-**Subject:** New roles at Monzo
+**Subject:** Hiring across 7 locations
 
-22 of Monzo's open roles were first posted in the last 30 days. That pace puts pressure on screening and scheduling. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+Monzo's postings list 7 distinct locations, including London, Barcelona and Dublin. Hiring in several places means many applicant pools to screen and many interview diaries to coordinate. We make AI recruiting software that screens applicants against role criteria and books interviews. Would it be worth a short conversation?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 33 words | signals: team-1, ats | writer: claude-sonnet-5-5_
 
-Monzo lists 65 open roles on its job board, across 3 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Monzo has 36 open roles in Tech on its Greenhouse job board. I work with AI recruiting software that screens applicants against role criteria and books interviews. Would you be open to connecting?

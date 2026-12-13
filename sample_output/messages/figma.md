@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 61 words | signals: team-1, roles, ats | writer: claude-sonnet-5-5_
 
-**Subject:** 147 open roles at Figma
+**Subject:** 47 open Sales roles at Figma
 
-Figma lists 147 open roles on its job board, across 13 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Figma has 47 open roles in Sales on its Greenhouse board, within 147 postings in total. Screening applicants against role criteria and booking interviews for that volume takes a lot of recruiter time. We make AI recruiting software that does both. Would it be useful to see how it could work alongside Greenhouse?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 52 words | signals: recruiting, roles | writer: claude-sonnet-5-5_
 
-**Subject:** Sales hiring at Figma
+**Subject:** Recruiting capacity at Figma
 
-47 of the 147 open roles at Figma are in Sales. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Greenhouse today? Open to a short call to compare notes?
+Figma has 5 open recruiting or talent roles, including a Manager, Recruiting in London. Meanwhile the board lists 147 open postings. Our AI recruiting software screens applicants against role criteria and books interviews, which may take some early-stage work off the team. Worth a short conversation?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 58 words | signals: recruiting | writer: template_
+_QA: PASS | 60 words | signals: recent, roles, team-count, ats | writer: claude-sonnet-5-5_
 
-**Subject:** Figma talent team
+**Subject:** 36 new postings in 30 days
 
-Figma lists 5 open recruiting or talent roles of its own. Growing the talent team usually means the current recruiters are stretched. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+36 of Figma's 147 dated postings were first published between 13 November and 13 December 2026. That is a steady flow of new roles across 13 teams. Our AI recruiting software screens applicants against role criteria and books interviews. Open to a look at how it could fit with your Greenhouse setup?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 36 words | signals: loc-count, loc-1, loc-2, loc-4 | writer: claude-sonnet-5-5_
 
-Figma lists 147 open roles on its job board, across 13 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Figma's Greenhouse board lists open roles in 12 locations, including San Francisco, New York and London. We make AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share more.

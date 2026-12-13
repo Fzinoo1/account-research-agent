@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 56 words | signals: roles, team-count, ats | writer: claude-sonnet-5-5_
 
-**Subject:** 904 open roles at OpenAI
+**Subject:** Screening across 904 open roles
 
-OpenAI lists 904 open roles on its job board, across 32 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+OpenAI has 904 postings on its public Ashby job board, spread across 32 teams. Our AI recruiting software screens applicants against each role's criteria and books interviews, which may ease the load on a recruiting team handling that spread. Would a short call next week be worth your time?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 73 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 56 words | signals: team-1, team-2 | writer: claude-sonnet-5-5_
 
-**Subject:** Go To Market hiring at OpenAI
+**Subject:** Go To Market and Applied AI hiring
 
-237 of the 904 open roles at OpenAI are in Go To Market. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+OpenAI lists 237 open roles in Go To Market and 124 in Applied AI. Those two teams will draw very different applicants. Our software screens applicants against the criteria set for each role and books interviews. Would a short conversation about how it could fit be useful?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 58 words | signals: recruiting | writer: template_
+_QA: PASS | 52 words | signals: loc-count, loc-2, loc-4, loc-5, recruiting | writer: claude-sonnet-5-5_
 
-**Subject:** OpenAI talent team
+**Subject:** Hiring across 24 locations
 
-OpenAI lists 24 open recruiting or talent roles of its own. Growing the talent team usually means the current recruiters are stretched. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+OpenAI's postings list 24 distinct locations, including London, Singapore and Tokyo. Our AI recruiting software screens applicants against role criteria and books interviews, which can help when hiring runs across several places. Your board also shows 24 recruiting or talent roles open. Worth a brief call?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 35 words | signals: recruiting, ats | writer: claude-sonnet-5-5_
 
-OpenAI lists 904 open roles on its job board, across 32 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+OpenAI has 24 open recruiting or talent roles on its Ashby board. I work with AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share how it works.

@@ -40,8 +40,9 @@ def draft_account(res: Research, use_llm: bool = False, client=None) -> Tuple[
                 if r.passed:
                     drafts.append(d)
                 else:
+                    rejected = " ".join(filter(None, [d.subject, d.body])).replace("\n", " ")
                     log.append(f"Claude draft {v} failed QA ({'; '.join(r.failures)}); "
-                               "used template draft.")
+                               f"used template draft. Rejected text: \"{rejected}\"")
                     drafts.append(fallback)
         elif got is None and not log:
             log.append("Claude returned no usable drafts; used template drafts.")
@@ -58,6 +59,13 @@ def run(snapshots: Path, out: Path, use_llm: bool = False, client=None) -> List[
         results.append((res, sc, checked, log))
     results.sort(key=lambda r: (-r[1].total, -r[1].timing, r[0].account.name.lower()))
     write_outputs(results, out)
+    if use_llm:
+        # Keep the template drafts beside Claude's for comparison.
+        (out / "messages_template").mkdir(parents=True, exist_ok=True)
+        for res, _, _, _ in results:
+            checked, log = draft_account(res)
+            (out / "messages_template" / f"{res.account.slug}.md").write_text(
+                render_messages(res, checked, log))
     return results
 
 
@@ -112,6 +120,10 @@ def write_outputs(results: List[Result], out: Path) -> None:
                  "signal_ids": d.signal_ids, "writer": d.writer} for d, r in checked],
                 "log": log})
     (out / "qa_report.json").write_text(json.dumps(report, indent=2) + "\n")
+    (out / "drafts.json").write_text(json.dumps(
+        [{"company": res.account.name, "slug": res.account.slug, "log": log,
+          "drafts": [asdict(d) for d, _ in checked]}
+         for res, _, checked, log in results], indent=2) + "\n")
     (out / "research.json").write_text(json.dumps(
         [{"company": r.account.name, "snapshot_date": r.snapshot_date,
           "signals": [s.to_dict() for s in r.signals], "notes": r.notes,

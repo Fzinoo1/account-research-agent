@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 65 words | signals: roles, team-count | writer: template_
+_QA: PASS | 55 words | signals: roles, team-count, ats | writer: claude-sonnet-5-5_
 
-**Subject:** 39 open roles at Runway
+**Subject:** Hiring across 11 teams
 
-Runway lists 39 open roles on its job board, across 11 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Runway has 39 open roles on Ashby across 11 teams. Each role needs applicants screened against its own criteria. Our software screens applicants against the criteria you set and books interviews with those who fit. Would it be worth a short conversation about how your team handles screening today?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 69 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 51 words | signals: recruiting, roles | writer: claude-sonnet-5-5_
 
-**Subject:** Commercial hiring at Runway
+**Subject:** Recruiting capacity
 
-8 of the 39 open roles at Runway are in Commercial. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+Runway has one open recruiting role, a Recruiting Coordinator, against 39 open roles in total. Our software screens applicants against role criteria and books interviews, which may take some first-pass and scheduling work off the recruiting team. Open to a short call to see if it fits?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 59 words | signals: recruiting | writer: template_
+_QA: PASS | 41 words | signals: loc-1, roles | writer: claude-sonnet-5-5_
 
-**Subject:** Runway talent team
+**Subject:** Remote applicant screening
 
-Runway lists 1 open recruiting or talent role on its job board. Growing the talent team usually means the current recruiters are stretched. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+31 of Runway's open roles list Remote as a location. Our software screens applicants against role criteria and books interviews, so candidates in different places go through one consistent process. Could I send a short overview?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 30 words | signals: roles, team-count | writer: template_
+_QA: PASS | 37 words | signals: team-1, team-2 | writer: claude-sonnet-5-5_
 
-Runway lists 39 open roles on its job board, across 11 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Runway has 8 open roles in Commercial and 7 in Customer Experience. I work on AI recruiting software that screens applicants against role criteria and books interviews. Happy to connect and share how it works if useful.

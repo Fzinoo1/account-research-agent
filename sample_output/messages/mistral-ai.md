@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 67 words | signals: roles, team-count | writer: template_
+_QA: PASS | 49 words | signals: recruiting, roles | writer: claude-sonnet-5-5_
 
-**Subject:** 291 open roles at Mistral AI
+**Subject:** Recruiting team workload
 
-Mistral AI lists 291 open roles on its job board, across 10 teams. At that volume, screening applicants and booking interviews usually take most of a recruiter's week. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. Worth a short call to see if it fits?
+Mistral AI has 14 open recruiting or talent roles, including Recruiting Coordinator and Recruiting Operations Manager. Our software screens applicants against role criteria and books interviews, which may take some pressure off a team hiring across 291 postings. Would a short call be useful?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 71 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 50 words | signals: roles, ats, team-count | writer: claude-sonnet-5-5_
 
-**Subject:** Solutions hiring at Mistral AI
+**Subject:** Screening across 291 roles
 
-101 of the 291 open roles at Mistral AI are in Solutions. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+Mistral AI has 291 open roles on its public Ashby job board, spread across 10 teams. Our software screens applicants against role criteria and books interviews. If screening volume is a pressure point, I can show how it works. Would a short call suit?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 60 words | signals: recruiting | writer: template_
+_QA: PASS | 47 words | signals: team-1, loc-count | writer: claude-sonnet-5-5_
 
-**Subject:** Mistral AI talent team
+**Subject:** Solutions hiring volume
 
-Mistral AI lists 14 open recruiting or talent roles of its own. Growing the talent team usually means the current recruiters are stretched. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+101 of Mistral AI's open roles are in Solutions, the largest team on its job board. Our software screens applicants against role criteria and books interviews, which could help when hiring runs across 23 locations. Would it be worth a short call?
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 31 words | signals: roles, team-count | writer: template_
+_QA: PASS | 27 words | signals: loc-count, loc-1 | writer: claude-sonnet-5-5_
 
-Mistral AI lists 291 open roles on its job board, across 10 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
+Mistral AI's postings list 23 distinct locations, with 172 roles in Paris. We build software that screens applicants against role criteria and books interviews. Open to connecting?
