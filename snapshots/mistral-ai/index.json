@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Mistral AI",
+    "website": "https://mistral.ai",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://mistral.ai",
+      "final_url": "https://mistral.ai",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:57+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-d8d7cda564.html"
+    },
+    {
+      "url": "https://mistral.ai/careers/",
+      "final_url": "https://mistral.ai/careers/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:58+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-e3077fed5d.html"
+    },
+    {
+      "url": "https://mistral.ai/about/",
+      "final_url": "https://mistral.ai/about/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:59+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-444e37cda2.html"
+    },
+    {
+      "url": "https://mistral.ai/news/",
+      "final_url": "https://mistral.ai/news/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:00+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-82f8c06dfe.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mistral.ai",
+      "final_url": "https://jobs.ashbyhq.com/mistral.ai",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:00+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-4b28ecc5ed.json"
+    }
+  ]
+}

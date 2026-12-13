@@ -1,0 +1,95 @@
+{
+  "account": {
+    "name": "Supabase",
+    "website": "https://supabase.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://supabase.com",
+      "final_url": "https://supabase.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:50+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-49910bd3f6.html"
+    },
+    {
+      "url": "https://supabase.com/careers",
+      "final_url": "https://supabase.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:51+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-9d69a41fc5.html"
+    },
+    {
+      "url": "https://supabase.com/company",
+      "final_url": "https://supabase.com/company",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:52+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-f69d47fcc4.html"
+    },
+    {
+      "url": "https://supabase.com/newsroom",
+      "final_url": "https://supabase.com/newsroom",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:53+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://supabase.com/press",
+      "final_url": "https://supabase.com/press",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:54+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://supabase.com/news",
+      "final_url": "https://supabase.com/news",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:55+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://supabase.com/blog",
+      "final_url": "https://supabase.com/blog",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:56+00:00",
+      "error": "",
+      "kind": "blog",
+      "file": "blog-74867ac099.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/supabase",
+      "final_url": "https://jobs.ashbyhq.com/supabase",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:57+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-6dd685636e.json"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Figma",
+    "website": "https://www.figma.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://www.figma.com",
+      "final_url": "https://www.figma.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:22+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-8cbd7ec81c.html"
+    },
+    {
+      "url": "https://www.figma.com/careers/",
+      "final_url": "https://www.figma.com/careers/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:23+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-cc5b1a9e71.html"
+    },
+    {
+      "url": "https://www.figma.com/about",
+      "final_url": "https://www.figma.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:24+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-7995fa5cb4.html"
+    },
+    {
+      "url": "https://www.figma.com/newsroom/",
+      "final_url": "https://www.figma.com/newsroom/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:26+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-ae8bbd678f.html"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+      "final_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+      "status": 200,
+      "content_type": "application/json",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:27+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-521d0c69ad.json"
+    }
+  ]
+}

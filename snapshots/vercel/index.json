@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Vercel",
+    "website": "https://vercel.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://vercel.com",
+      "final_url": "https://vercel.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:46+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-e1b397fc32.html"
+    },
+    {
+      "url": "https://vercel.com/careers",
+      "final_url": "https://vercel.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:47+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-44fd0e82f0.html"
+    },
+    {
+      "url": "https://vercel.com/about",
+      "final_url": "https://vercel.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:48+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-2331e93505.html"
+    },
+    {
+      "url": "https://vercel.com/press",
+      "final_url": "https://vercel.com/press",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:49+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-4dfd61b326.html"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+      "final_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+      "status": 200,
+      "content_type": "application/json",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:49+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-6139ccab5f.json"
+    }
+  ]
+}

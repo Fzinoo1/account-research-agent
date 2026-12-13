@@ -1,0 +1,97 @@
+{
+  "account": {
+    "name": "Anthropic",
+    "website": "https://www.anthropic.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://www.anthropic.com",
+      "final_url": "https://www.anthropic.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:39+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-3db08cfd5c.html"
+    },
+    {
+      "url": "https://www.anthropic.com/careers",
+      "final_url": "https://www.anthropic.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:40+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-131d7342e9.html"
+    },
+    {
+      "url": "https://www.anthropic.com/about",
+      "final_url": "https://www.anthropic.com/about",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:41+00:00",
+      "error": "",
+      "kind": "about"
+    },
+    {
+      "url": "https://www.anthropic.com/company",
+      "final_url": "https://www.anthropic.com/company",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:42+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-2b7efd1501.html"
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "final_url": "https://www.anthropic.com/news",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:43+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-cfba690417.html"
+    },
+    {
+      "url": "https://www.anthropic.com/search",
+      "final_url": "https://www.anthropic.com/search",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:44+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-9786f905d1.html"
+    },
+    {
+      "url": "https://www.anthropic.com/careers/jobs",
+      "final_url": "https://www.anthropic.com/careers/jobs",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:45+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-fba3a7ca1f.html"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+      "final_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+      "status": 200,
+      "content_type": "application/json",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:47+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-9659aeaf50.json"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Replit",
+    "website": "https://replit.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://replit.com",
+      "final_url": "https://replit.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:12+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-bf69132f13.html"
+    },
+    {
+      "url": "https://replit.com/careers",
+      "final_url": "https://replit.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:14+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-1eb0526094.html"
+    },
+    {
+      "url": "https://replit.com/about",
+      "final_url": "https://replit.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:14+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-fb51869c2e.html"
+    },
+    {
+      "url": "https://replit.com/news",
+      "final_url": "https://replit.com/news",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:15+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-55b892ed49.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/replit",
+      "final_url": "https://jobs.ashbyhq.com/replit",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:16+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-b1a14ecc7b.json"
+    }
+  ]
+}

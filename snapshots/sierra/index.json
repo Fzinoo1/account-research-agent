@@ -1,0 +1,95 @@
+{
+  "account": {
+    "name": "Sierra",
+    "website": "https://sierra.ai",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://sierra.ai",
+      "final_url": "https://sierra.ai",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:14+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-2afb1acdee.html"
+    },
+    {
+      "url": "https://sierra.ai/careers",
+      "final_url": "https://sierra.ai/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:15+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-46521bf29b.html"
+    },
+    {
+      "url": "https://sierra.ai/about",
+      "final_url": "https://sierra.ai/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:16+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-9a1c680f2d.html"
+    },
+    {
+      "url": "https://sierra.ai/newsroom",
+      "final_url": "https://sierra.ai/newsroom",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:17+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://sierra.ai/press",
+      "final_url": "https://sierra.ai/press",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:18+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://sierra.ai/news",
+      "final_url": "https://sierra.ai/news",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:19+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://sierra.ai/blog",
+      "final_url": "https://sierra.ai/blog",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:20+00:00",
+      "error": "",
+      "kind": "blog",
+      "file": "blog-34eea07b5e.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Sierra",
+      "final_url": "https://jobs.ashbyhq.com/Sierra",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:20+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-a1e42ee479.json"
+    }
+  ]
+}

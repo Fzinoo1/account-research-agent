@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Cohere",
+    "website": "https://cohere.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://cohere.com",
+      "final_url": "https://cohere.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:01+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-f1d14c98ab.html"
+    },
+    {
+      "url": "https://cohere.com/careers",
+      "final_url": "https://cohere.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:03+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-df154ac06c.html"
+    },
+    {
+      "url": "https://cohere.com/about",
+      "final_url": "https://cohere.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:04+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-c02f17496a.html"
+    },
+    {
+      "url": "https://cohere.com/newsroom",
+      "final_url": "https://cohere.com/newsroom",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:04+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-57ef3db0b3.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cohere",
+      "final_url": "https://jobs.ashbyhq.com/cohere",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:05+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-9dd59f0ad5.json"
+    }
+  ]
+}

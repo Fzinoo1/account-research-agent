@@ -1,0 +1,95 @@
+{
+  "account": {
+    "name": "Notion",
+    "website": "https://www.notion.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://www.notion.com",
+      "final_url": "https://www.notion.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:28+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-8533e60622.html"
+    },
+    {
+      "url": "https://www.notion.com/careers",
+      "final_url": "https://www.notion.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:29+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-7372fa63f3.html"
+    },
+    {
+      "url": "https://www.notion.com/about",
+      "final_url": "https://www.notion.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:30+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-6437b53034.html"
+    },
+    {
+      "url": "https://www.notion.com/newsroom",
+      "final_url": "https://app.notion.com/newsroom",
+      "status": 401,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:32+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://www.notion.com/press",
+      "final_url": "https://app.notion.com/press",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:33+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://www.notion.com/news",
+      "final_url": "https://app.notion.com/news",
+      "status": 401,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:34+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://www.notion.com/blog",
+      "final_url": "https://www.notion.com/blog",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:34+00:00",
+      "error": "",
+      "kind": "blog",
+      "file": "blog-be06882a04.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/notion",
+      "final_url": "https://jobs.ashbyhq.com/notion",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:35+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-479163a2ef.json"
+    }
+  ]
+}

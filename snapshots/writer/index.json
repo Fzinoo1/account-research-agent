@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Writer",
+    "website": "https://writer.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://writer.com",
+      "final_url": "https://writer.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:23+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-90753a4e31.html"
+    },
+    {
+      "url": "https://writer.com/company/careers/",
+      "final_url": "https://writer.com/company/careers/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:24+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-82b543ac31.html"
+    },
+    {
+      "url": "https://writer.com/company/about/",
+      "final_url": "https://writer.com/company/about/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:25+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-8e9d3a8405.html"
+    },
+    {
+      "url": "https://writer.com/newsroom/",
+      "final_url": "https://writer.com/newsroom/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:26+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-611857f744.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/writer",
+      "final_url": "https://jobs.ashbyhq.com/writer",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:26+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-e9acb86dbc.json"
+    }
+  ]
+}

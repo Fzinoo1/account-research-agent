@@ -1,0 +1,76 @@
+{
+  "account": {
+    "name": "OpenAI",
+    "website": "https://openai.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://openai.com",
+      "final_url": "https://openai.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:48+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-505d63af7c.html"
+    },
+    {
+      "url": "https://openai.com/careers/",
+      "final_url": "https://openai.com/careers/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:49+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-08aa5edd14.html"
+    },
+    {
+      "url": "https://openai.com/about/",
+      "final_url": "https://openai.com/about/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:50+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-1639f4c414.html"
+    },
+    {
+      "url": "https://openai.com/news/",
+      "final_url": "https://openai.com/news/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:51+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-cd4de9e9e7.html"
+    },
+    {
+      "url": "https://openai.com/careers/search/",
+      "final_url": "https://openai.com/careers/search/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:53+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-844ac5d086.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/openai",
+      "final_url": "https://jobs.ashbyhq.com/openai",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:41:56+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-1424be8ed2.json"
+    }
+  ]
+}

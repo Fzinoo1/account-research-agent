@@ -1,0 +1,21 @@
+rank,company,website,grade,total,fit,timing,open_roles,top_teams,ats,top_reason,snapshot_date,drafts_passed
+1,Anthropic,https://www.anthropic.com,A,73,50,23,718,Sales; Applied AI; AI Research & Engineering,Greenhouse,Open roles: 718 open roles on the public job board,2026-12-13,4/4
+2,Figma,https://www.figma.com,B,68,45,23,147,Sales; Engineering; Marketing,Greenhouse,"Hiring recruiters: 5 open recruiting or talent roles, e.g. Manager, Recruiting (London, United Kingdom); Manager, Recruiting - Engineering; Manager, Recruiting - Sales",2026-12-13,4/4
+3,Ramp,https://ramp.com,B,68,45,23,185,Sales; Engineering; Marketing,Ashby,"Hiring recruiters: 7 open recruiting or talent roles, e.g. Lead Recruiter | Design; Lead Recruiter | Executive; Recruiting Coordinator (Temporary Full Time)",2026-12-13,4/4
+4,Mistral AI,https://mistral.ai,B,65,50,15,291,Solutions; Engineering & Infra; Science,Ashby,Open roles: 291 open roles on the public job board,2026-12-13,4/4
+5,OpenAI,https://openai.com,B,65,50,15,904,Go To Market; Applied AI; Scaling,Ashby,Open roles: 904 open roles on the public job board,2026-12-13,4/4
+6,Sierra,https://sierra.ai,B,65,50,15,201,Sales; Engineering; Product,Ashby,Open roles: 201 open roles on the public job board,2026-12-13,4/4
+7,Scale AI,https://scale.com,B,64,41,23,162,Corporate; Human Frontier Collective; University,Greenhouse,"Hiring recruiters: 1 open recruiting or talent role, e.g. Growth Recruiter, High Volume - Contract",2026-12-13,4/4
+8,Supabase,https://supabase.com,B,63,40,23,80,Engineering; Support; Marketing,Ashby,"Hiring recruiters: 1 open recruiting or talent role, e.g. Talent Operations Coordinator",2026-12-13,4/4
+9,Vercel,https://vercel.com,B,63,40,23,77,Engineering; Account Executive; Marketing,Greenhouse,"Hiring recruiters: 3 open recruiting or talent roles, e.g. Recruiting Coordinator (Contract); Senior Recruiter; Senior Strategic Sourcing Manager - Engineering",2026-12-13,4/4
+10,Cohere,https://cohere.com,B,60,45,15,117,Revenue; Modeling; Engineering & Infra,Ashby,"Hiring recruiters: 5 open recruiting or talent roles, e.g. Direct Strategic Sourcing Lead; People Operations Generalist; Talent Partner, G&A",2026-12-13,4/4
+11,Notion,https://www.notion.com,B,60,45,15,172,Sales; Outcomes Architect; Engineering,Ashby,"Hiring recruiters: 11 open recruiting or talent roles, e.g. Business Recruiter, Foundation (G&A); GTM Recruiter, Singapore; GTM Recruiter, Tokyo",2026-12-13,4/4
+12,Clay,https://www.clay.com,B,58,35,23,57,GTM - Sales; Engineering; People,Ashby,"Hiring recruiters: 5 open recruiting or talent roles, e.g. Early Career Recruiter; GTM Recruiter; Ops Recruiter",2026-12-13,4/4
+13,Monzo,https://monzo.com,B,51,36,15,65,Tech; Business; Operations,Greenhouse,Postings in last 30 days: 22 of 65 postings (34%) first published in the 30 days before the snapshot,2026-12-13,4/4
+14,Runway,https://runwayml.com,B,50,35,15,39,Commercial; Customer Experience; Marketing & Creative,Ashby,"Hiring recruiters: 1 open recruiting or talent role, e.g. Recruiting Coordinator",2026-12-13,4/4
+15,Replit,https://replit.com,C,43,35,8,36,Engineering; GTM; G&A,Ashby,"Teams hiring: 6 teams hiring, largest: Engineering, GTM, G&A",2026-12-13,4/4
+16,Writer,https://writer.com,C,38,30,8,49,"Delivery & customer success; Engineering, product & design; Sales",Ashby,"Teams hiring: 6 teams hiring, largest: Delivery & customer success, Engineering, product & design, Sales",2026-12-13,4/4
+17,Linear,https://linear.app,C,31,31,0,30,GTM; Product; Operations,Ashby,Distinct locations: 5 distinct locations in postings,2026-12-13,4/4
+18,Airwallex,https://www.airwallex.com,C,20,0,20,unknown,,,"Growth or funding news: Dated 2026-06-25: ""Airwallex Secures $320 Million in Series H Funding, Valuation Hits $11 Billion""",2026-12-13,4/4
+19,Stripe,https://stripe.com,C,8,0,8,unknown,,,"Growth or funding news: Undated or older than 12 months: ""Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former e...""",2026-12-13,4/4
+20,Retool,https://retool.com,C,5,5,0,unknown,,Gem,ATS visible: Careers page links to Gem,2026-12-13,4/4

@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Airwallex",
+    "website": "https://www.airwallex.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://www.airwallex.com",
+      "final_url": "https://www.airwallex.com/en-uk",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:39+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-47402851bc.html"
+    },
+    {
+      "url": "https://careers.airwallex.com",
+      "final_url": "https://careers.airwallex.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:41+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-8a9d20427b.html"
+    },
+    {
+      "url": "https://www.airwallex.com/about",
+      "final_url": "https://www.airwallex.com/global/who-we-are",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:42+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-20a7a388d4.html"
+    },
+    {
+      "url": "https://www.airwallex.com/global/newsroom",
+      "final_url": "https://www.airwallex.com/global/newsroom",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:43+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-52c86af04c.html"
+    },
+    {
+      "url": "https://careers.airwallex.com/jobs/",
+      "final_url": "https://careers.airwallex.com/jobs/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:43+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-243ec2b636.html"
+    }
+  ]
+}

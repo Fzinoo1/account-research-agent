@@ -1,0 +1,54 @@
+{
+  "account": {
+    "name": "Retool",
+    "website": "https://retool.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://retool.com",
+      "final_url": "https://retool.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:34+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-e6443dd633.html"
+    },
+    {
+      "url": "https://retool.com/careers",
+      "final_url": "https://retool.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:35+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-f1968abd2c.html"
+    },
+    {
+      "url": "https://retool.com/about",
+      "final_url": "https://retool.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:36+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-3d20635380.html"
+    },
+    {
+      "url": "https://retool.com/newsroom",
+      "final_url": "https://retool.com/newsroom",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:37+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-15e926060d.html"
+    }
+  ]
+}

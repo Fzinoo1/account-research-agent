@@ -1,0 +1,11 @@
+{
+  "account": {"name": "Acme Robotics", "website": "https://acme.example", "careers_url": ""},
+  "user_agent": "test",
+  "pages": [
+    {"url": "https://acme.example", "final_url": "https://acme.example", "status": 200, "content_type": "text/html", "robots_allowed": true, "fetched_at": "2026-12-01T10:00:00+00:00", "error": "", "kind": "home", "file": "home.html"},
+    {"url": "https://acme.example/careers", "final_url": "https://acme.example/careers", "status": 200, "content_type": "text/html", "robots_allowed": true, "fetched_at": "2026-12-01T10:00:02+00:00", "error": "", "kind": "careers", "file": "careers.html"},
+    {"url": "https://acme.example/about", "final_url": "https://acme.example/about", "status": 200, "content_type": "text/html", "robots_allowed": true, "fetched_at": "2026-12-01T10:00:04+00:00", "error": "", "kind": "about", "file": "about.html"},
+    {"url": "https://acme.example/press", "final_url": "https://acme.example/press", "status": null, "content_type": "", "robots_allowed": false, "fetched_at": "2026-12-01T10:00:05+00:00", "error": "", "kind": "press"},
+    {"url": "https://boards-api.greenhouse.io/v1/boards/acmerobotics/departments", "final_url": "https://boards-api.greenhouse.io/v1/boards/acmerobotics/departments", "status": 200, "content_type": "application/json", "robots_allowed": true, "fetched_at": "2026-12-01T10:00:06+00:00", "error": "", "kind": "job_board", "file": "board.json"}
+  ]
+}

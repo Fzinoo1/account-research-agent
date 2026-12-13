@@ -1,0 +1,3653 @@
+[
+  {
+    "company": "Anthropic",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Greenhouse",
+        "evidence": "Careers page links to https://job-boards.greenhouse.io/anthropic/jobs/4980436008",
+        "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/4980436008",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "718",
+        "evidence": "718 postings listed on the public Greenhouse job board",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 718,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "19",
+        "evidence": "Postings span 19 teams",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 19,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Sales",
+        "evidence": "148 open roles in Sales",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 148,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Applied AI",
+        "evidence": "80 open roles in Applied AI",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 80,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "AI Research & Engineering",
+        "evidence": "75 open roles in AI Research & Engineering",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 75,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Engineering & Design - Product",
+        "evidence": "58 open roles in Engineering & Design - Product",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 58,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Security",
+        "evidence": "55 open roles in Security",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 55,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "36",
+        "evidence": "Postings list 36 distinct locations",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 36,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco, CA",
+        "evidence": "505 open roles list San Francisco, CA",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 505,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "New York City, NY",
+        "evidence": "398 open roles list New York City, NY",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 398,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Seattle, WA",
+        "evidence": "201 open roles list Seattle, WA",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 201,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "Washington, DC",
+        "evidence": "74 open roles list Washington, DC",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 74,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "London, UK",
+        "evidence": "53 open roles list London, UK",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 53,
+        "date": null
+      },
+      {
+        "id": "recent",
+        "kind": "recent_postings",
+        "value": "207",
+        "evidence": "207 of 718 dated postings were first published in the 30 days between 2026-11-13 and 2026-12-13",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 207,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "17",
+        "evidence": "17 open recruiting or talent roles, e.g. APAC Recruiting Coordinator; Business Recruiter; Business Recruiter, London",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/departments",
+        "count": 17,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 50,
+      "timing": 23,
+      "grade": "A",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 25,
+          "max_points": 25,
+          "reason": "718 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "19 teams hiring, largest: Sales, Applied AI, AI Research & Engineering"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "36 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Greenhouse"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "17 open recruiting or talent roles, e.g. APAC Recruiting Coordinator; Business Recruiter; Business Recruiter, London"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 8,
+          "max_points": 15,
+          "reason": "207 of 718 postings (29%) first published in the 30 days before the snapshot"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Figma",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Greenhouse",
+        "evidence": "Careers page links to https://boards.greenhouse.io/figma/jobs/6118332004?gh_jid=6118332004",
+        "source_url": "https://boards.greenhouse.io/figma/jobs/6118332004?gh_jid=6118332004",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "147",
+        "evidence": "147 postings listed on the public Greenhouse job board",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 147,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "13",
+        "evidence": "Postings span 13 teams",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Sales",
+        "evidence": "47 open roles in Sales",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 47,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "28 open roles in Engineering",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 28,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Marketing",
+        "evidence": "12 open roles in Marketing",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 12,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Design",
+        "evidence": "11 open roles in Design",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Figma Weave",
+        "evidence": "11 open roles in Figma Weave",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "12",
+        "evidence": "Postings list 12 distinct locations",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 12,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco, CA",
+        "evidence": "92 open roles list San Francisco, CA",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 92,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "New York, NY",
+        "evidence": "92 open roles list New York, NY",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 92,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "United States",
+        "evidence": "81 open roles list United States",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 81,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "London, England",
+        "evidence": "17 open roles list London, England",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 17,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Berlin, Germany",
+        "evidence": "7 open roles list Berlin, Germany",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "recent",
+        "kind": "recent_postings",
+        "value": "36",
+        "evidence": "36 of 147 dated postings were first published in the 30 days between 2026-11-13 and 2026-12-13",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 36,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "5",
+        "evidence": "5 open recruiting or talent roles, e.g. Manager, Recruiting (London, United Kingdom); Manager, Recruiting - Engineering; Manager, Recruiting - Sales",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/figma/departments",
+        "count": 5,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 45,
+      "timing": 23,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 20,
+          "max_points": 25,
+          "reason": "147 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "13 teams hiring, largest: Sales, Engineering, Marketing"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "12 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Greenhouse"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "5 open recruiting or talent roles, e.g. Manager, Recruiting (London, United Kingdom); Manager, Recruiting - Engineering; Manager, Recruiting - Sales"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 8,
+          "max_points": 15,
+          "reason": "36 of 147 postings (24%) first published in the 30 days before the snapshot"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Ramp",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+        "source_url": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "185",
+        "evidence": "185 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 185,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "14",
+        "evidence": "Postings span 14 teams",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 14,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Sales",
+        "evidence": "90 open roles in Sales",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 90,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "38 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 38,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Marketing",
+        "evidence": "13 open roles in Marketing",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "People & Talent",
+        "evidence": "12 open roles in People & Talent",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 12,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Design",
+        "evidence": "6 open roles in Design",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "8",
+        "evidence": "Postings list 8 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 8,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "New York, NY (HQ)",
+        "evidence": "137 open roles list New York, NY (HQ)",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 137,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Remote (US)",
+        "evidence": "22 open roles list Remote (US)",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 22,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "London, UK",
+        "evidence": "9 open roles list London, UK",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "San Francisco, CA",
+        "evidence": "9 open roles list San Francisco, CA",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Toronto, ON",
+        "evidence": "5 open roles list Toronto, ON",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "7",
+        "evidence": "7 open recruiting or talent roles, e.g. Lead Recruiter | Design; Lead Recruiter | Executive; Recruiting Coordinator (Temporary Full Time)",
+        "source_url": "https://jobs.ashbyhq.com/ramp",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "Ramp reaches a $44 billion valuation after raising $750 million to invest further in AI-powered financial operations.",
+        "evidence": "Ramp reaches a $44 billion valuation after raising $750 million to invest further in AI-powered financial operations.",
+        "source_url": "https://ramp.com/press",
+        "count": null,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 45,
+      "timing": 23,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 20,
+          "max_points": 25,
+          "reason": "185 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "14 teams hiring, largest: Sales, Engineering, Marketing"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "8 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 8,
+          "max_points": 20,
+          "reason": "Undated or older than 12 months: \"Ramp reaches a $44 billion valuation after raising $750 million to invest further in AI-powered financial o...\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "7 open recruiting or talent roles, e.g. Lead Recruiter | Design; Lead Recruiter | Executive; Recruiting Coordinator (Temporary Full Time)"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Mistral AI",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/mistral.ai",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "291",
+        "evidence": "291 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 291,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "10",
+        "evidence": "Postings span 10 teams",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Solutions",
+        "evidence": "101 open roles in Solutions",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 101,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Engineering & Infra",
+        "evidence": "54 open roles in Engineering & Infra",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 54,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Science",
+        "evidence": "35 open roles in Science",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 35,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Business",
+        "evidence": "31 open roles in Business",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 31,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Human Resources",
+        "evidence": "26 open roles in Human Resources",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 26,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "23",
+        "evidence": "Postings list 23 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 23,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "Paris",
+        "evidence": "172 open roles list Paris",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 172,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Palo Alto",
+        "evidence": "22 open roles list Palo Alto",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 22,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "London",
+        "evidence": "15 open roles list London",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "New York",
+        "evidence": "13 open roles list New York",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Munich",
+        "evidence": "12 open roles list Munich",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 12,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "14",
+        "evidence": "14 open recruiting or talent roles, e.g. Recruiting Coordinator; Recruiting Operations Manager; Talent Acquisition Lead - EMEA",
+        "source_url": "https://jobs.ashbyhq.com/mistral.ai",
+        "count": 14,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 50,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 25,
+          "max_points": 25,
+          "reason": "291 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "10 teams hiring, largest: Solutions, Engineering & Infra, Science"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "23 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "14 open recruiting or talent roles, e.g. Recruiting Coordinator; Recruiting Operations Manager; Talent Acquisition Lead - EMEA"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "OpenAI",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26/application",
+        "source_url": "https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26/application",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "904",
+        "evidence": "904 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 904,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "32",
+        "evidence": "Postings span 32 teams",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 32,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Go To Market",
+        "evidence": "237 open roles in Go To Market",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 237,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Applied AI",
+        "evidence": "124 open roles in Applied AI",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 124,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Scaling",
+        "evidence": "91 open roles in Scaling",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 91,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Research",
+        "evidence": "72 open roles in Research",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 72,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "User Operations",
+        "evidence": "54 open roles in User Operations",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 54,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "24",
+        "evidence": "Postings list 24 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 24,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco",
+        "evidence": "575 open roles list San Francisco",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 575,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Singapore",
+        "evidence": "46 open roles list Singapore",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 46,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "New York City",
+        "evidence": "45 open roles list New York City",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 45,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "London, UK",
+        "evidence": "42 open roles list London, UK",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 42,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Tokyo, Japan",
+        "evidence": "33 open roles list Tokyo, Japan",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 33,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "24",
+        "evidence": "24 open recruiting or talent roles, e.g. Business Recruiter; Executive Recruiting Coordinator; Executive Recruiting Coordinator, London",
+        "source_url": "https://jobs.ashbyhq.com/openai",
+        "count": 24,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 50,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 25,
+          "max_points": 25,
+          "reason": "904 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "32 teams hiring, largest: Go To Market, Applied AI, Scaling"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "24 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "24 open recruiting or talent roles, e.g. Business Recruiter; Executive Recruiting Coordinator; Executive Recruiting Coordinator, London"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Sierra",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/Sierra/cf34359f-1ac3-4eda-aa96-acbdf87fbc3b",
+        "source_url": "https://jobs.ashbyhq.com/Sierra/cf34359f-1ac3-4eda-aa96-acbdf87fbc3b",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "201",
+        "evidence": "201 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 201,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "11",
+        "evidence": "Postings span 11 teams",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Sales",
+        "evidence": "53 open roles in Sales",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 53,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "50 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 50,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Product",
+        "evidence": "44 open roles in Product",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 44,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Operations",
+        "evidence": "29 open roles in Operations",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 29,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Early Career",
+        "evidence": "7 open roles in Early Career",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "15",
+        "evidence": "Postings list 15 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco, CA",
+        "evidence": "101 open roles list San Francisco, CA",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 101,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "London",
+        "evidence": "34 open roles list London",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 34,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Singapore",
+        "evidence": "12 open roles list Singapore",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 12,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "US - Remote",
+        "evidence": "11 open roles list US - Remote",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "New York, NY",
+        "evidence": "7 open roles list New York, NY",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "5",
+        "evidence": "5 open recruiting or talent roles, e.g. People Operations; Recruiter (Contract); Recruiting Operations Specialist",
+        "source_url": "https://jobs.ashbyhq.com/Sierra",
+        "count": 5,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 50,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 25,
+          "max_points": 25,
+          "reason": "201 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "11 teams hiring, largest: Sales, Engineering, Product"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "15 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "5 open recruiting or talent roles, e.g. People Operations; Recruiter (Contract); Recruiting Operations Specialist"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Scale AI",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Greenhouse",
+        "evidence": "Careers page links to https://job-boards.greenhouse.io/scaleai/jobs/4728014005",
+        "source_url": "https://job-boards.greenhouse.io/scaleai/jobs/4728014005",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "162",
+        "evidence": "162 postings listed on the public Greenhouse job board",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 162,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "3",
+        "evidence": "Postings span 3 teams",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 3,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Corporate",
+        "evidence": "146 open roles in Corporate",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 146,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Human Frontier Collective",
+        "evidence": "9 open roles in Human Frontier Collective",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "University",
+        "evidence": "7 open roles in University",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "27",
+        "evidence": "Postings list 27 distinct locations",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 27,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco, CA",
+        "evidence": "79 open roles list San Francisco, CA",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 79,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "New York, NY",
+        "evidence": "63 open roles list New York, NY",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 63,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Washington, DC",
+        "evidence": "37 open roles list Washington, DC",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 37,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "London, UK",
+        "evidence": "15 open roles list London, UK",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "United States",
+        "evidence": "9 open roles list United States",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "recent",
+        "kind": "recent_postings",
+        "value": "18",
+        "evidence": "18 of 162 dated postings were first published in the 30 days between 2026-11-13 and 2026-12-13",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 18,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "1",
+        "evidence": "1 open recruiting or talent role, e.g. Growth Recruiter, High Volume - Contract",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+        "count": 1,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 41,
+      "timing": 23,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 20,
+          "max_points": 25,
+          "reason": "162 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 6,
+          "max_points": 10,
+          "reason": "3 teams hiring, largest: Corporate, Human Frontier Collective, University"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "27 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Greenhouse"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "1 open recruiting or talent role, e.g. Growth Recruiter, High Volume - Contract"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 8,
+          "max_points": 15,
+          "reason": "18 of 162 postings (11%) first published in the 30 days before the snapshot"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Supabase",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/supabase/a0b46de3-5617-41cc-8623-2be9b6fd6b49",
+        "source_url": "https://jobs.ashbyhq.com/supabase/a0b46de3-5617-41cc-8623-2be9b6fd6b49",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "80",
+        "evidence": "80 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 80,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "10",
+        "evidence": "Postings span 10 teams",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "35 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 35,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Support",
+        "evidence": "10 open roles in Support",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Marketing",
+        "evidence": "8 open roles in Marketing",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 8,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Operations",
+        "evidence": "7 open roles in Operations",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Product",
+        "evidence": "6 open roles in Product",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "11",
+        "evidence": "Postings list 11 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "Remote, Global",
+        "evidence": "44 open roles list Remote, Global",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 44,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Remote, AMER",
+        "evidence": "13 open roles list Remote, AMER",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Remote, APAC",
+        "evidence": "9 open roles list Remote, APAC",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "Remote, EMEA",
+        "evidence": "6 open roles list Remote, EMEA",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Remote, San Francisco, CA, US",
+        "evidence": "2 open roles list Remote, San Francisco, CA, US",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 2,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "1",
+        "evidence": "1 open recruiting or talent role, e.g. Talent Operations Coordinator",
+        "source_url": "https://jobs.ashbyhq.com/supabase",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "We've raised $1 billion in funding, backed by some of the world's leading investors.",
+        "evidence": "We've raised $1 billion in funding, backed by some of the world's leading investors.",
+        "source_url": "https://supabase.com/company",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-2",
+        "kind": "growth_news",
+        "value": "Supabase raises $80M Series B for its open source Firebase alternative",
+        "evidence": "Supabase raises $80M Series B for its open source Firebase alternative",
+        "source_url": "https://supabase.com/company",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-3",
+        "kind": "growth_news",
+        "value": "Supabase Announces $80 Million Series B Led by Felicis",
+        "evidence": "Supabase Announces $80 Million Series B Led by Felicis",
+        "source_url": "https://supabase.com/company",
+        "count": null,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 40,
+      "timing": 23,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 15,
+          "max_points": 25,
+          "reason": "80 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "10 teams hiring, largest: Engineering, Support, Marketing"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "11 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 8,
+          "max_points": 20,
+          "reason": "Undated or older than 12 months: \"We've raised $1 billion in funding, backed by some of the world's leading investors.\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "1 open recruiting or talent role, e.g. Talent Operations Coordinator"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Vercel",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Greenhouse",
+        "evidence": "Careers page links to https://job-boards.greenhouse.io/vercel/jobs/6231864004",
+        "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6231864004",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "77",
+        "evidence": "77 postings listed on the public Greenhouse job board",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 77,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "18",
+        "evidence": "Postings span 18 teams",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 18,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "15 open roles in Engineering",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Account Executive",
+        "evidence": "13 open roles in Account Executive",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Marketing",
+        "evidence": "6 open roles in Marketing",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Product",
+        "evidence": "5 open roles in Product",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Professional Services",
+        "evidence": "5 open roles in Professional Services",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "11",
+        "evidence": "Postings list 11 distinct locations",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "Hybrid - San Francisco",
+        "evidence": "23 open roles list Hybrid - San Francisco",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 23,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Hybrid - San Francisco, New York City, Austin",
+        "evidence": "19 open roles list Hybrid - San Francisco, New York City, Austin",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 19,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Hybrid - San Francisco, New York City",
+        "evidence": "14 open roles list Hybrid - San Francisco, New York City",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 14,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "Hybrid - London",
+        "evidence": "5 open roles list Hybrid - London",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Hybrid - New York City",
+        "evidence": "5 open roles list Hybrid - New York City",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "recent",
+        "kind": "recent_postings",
+        "value": "11",
+        "evidence": "11 of 77 dated postings were first published in the 30 days between 2026-11-13 and 2026-12-13",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "3",
+        "evidence": "3 open recruiting or talent roles, e.g. Recruiting Coordinator (Contract); Senior Recruiter; Senior Strategic Sourcing Manager - Engineering",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/vercel/departments",
+        "count": 3,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 40,
+      "timing": 23,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 15,
+          "max_points": 25,
+          "reason": "77 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "18 teams hiring, largest: Engineering, Account Executive, Marketing"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "11 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Greenhouse"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "3 open recruiting or talent roles, e.g. Recruiting Coordinator (Contract); Senior Recruiter; Senior Strategic Sourcing Manager - Engineering"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 8,
+          "max_points": 15,
+          "reason": "11 of 77 postings (14%) first published in the 30 days before the snapshot"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Cohere",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/cohere",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "117",
+        "evidence": "117 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 117,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "11",
+        "evidence": "Postings span 11 teams",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Revenue",
+        "evidence": "34 open roles in Revenue",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 34,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Modeling",
+        "evidence": "20 open roles in Modeling",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 20,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Engineering & Infra",
+        "evidence": "15 open roles in Engineering & Infra",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Product & Design",
+        "evidence": "13 open roles in Product & Design",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Business Operations",
+        "evidence": "11 open roles in Business Operations",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "27",
+        "evidence": "Postings list 27 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 27,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "United States",
+        "evidence": "19 open roles list United States",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 19,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Toronto",
+        "evidence": "19 open roles list Toronto",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 19,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Canada",
+        "evidence": "11 open roles list Canada",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "London",
+        "evidence": "9 open roles list London",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Ottawa",
+        "evidence": "6 open roles list Ottawa",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "5",
+        "evidence": "5 open recruiting or talent roles, e.g. Direct Strategic Sourcing Lead; People Operations Generalist; Talent Partner, G&A",
+        "source_url": "https://jobs.ashbyhq.com/cohere",
+        "count": 5,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 45,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 20,
+          "max_points": 25,
+          "reason": "117 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "11 teams hiring, largest: Revenue, Modeling, Engineering & Infra"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "27 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "5 open recruiting or talent roles, e.g. Direct Strategic Sourcing Lead; People Operations Generalist; Talent Partner, G&A"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Notion",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13",
+        "source_url": "https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "172",
+        "evidence": "172 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 172,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "15",
+        "evidence": "Postings span 15 teams",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Sales",
+        "evidence": "69 open roles in Sales",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 69,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Outcomes Architect",
+        "evidence": "18 open roles in Outcomes Architect",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 18,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "17 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 17,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "People",
+        "evidence": "16 open roles in People",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 16,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Marketing",
+        "evidence": "10 open roles in Marketing",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "11",
+        "evidence": "Postings list 11 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco, California",
+        "evidence": "68 open roles list San Francisco, California",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 68,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Dublin, Ireland",
+        "evidence": "32 open roles list Dublin, Ireland",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 32,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Tokyo, Japan",
+        "evidence": "23 open roles list Tokyo, Japan",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 23,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "New York, New York",
+        "evidence": "21 open roles list New York, New York",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 21,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Singapore",
+        "evidence": "8 open roles list Singapore",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 8,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "11",
+        "evidence": "11 open recruiting or talent roles, e.g. Business Recruiter, Foundation (G&A); GTM Recruiter, Singapore; GTM Recruiter, Tokyo",
+        "source_url": "https://jobs.ashbyhq.com/notion",
+        "count": 11,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 45,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 20,
+          "max_points": 25,
+          "reason": "172 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "15 teams hiring, largest: Sales, Outcomes Architect, Engineering"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "11 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "11 open recruiting or talent roles, e.g. Business Recruiter, Foundation (G&A); GTM Recruiter, Singapore; GTM Recruiter, Tokyo"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Clay",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/claylabs/embed",
+        "source_url": "https://jobs.ashbyhq.com/claylabs/embed",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "57",
+        "evidence": "57 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 57,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "10",
+        "evidence": "Postings span 10 teams",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "GTM - Sales",
+        "evidence": "10 open roles in GTM - Sales",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "10 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "People",
+        "evidence": "8 open roles in People",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 8,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "GTM Ops",
+        "evidence": "7 open roles in GTM Ops",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "CX",
+        "evidence": "7 open roles in CX",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "3",
+        "evidence": "Postings list 3 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 3,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "New York",
+        "evidence": "36 open roles list New York",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 36,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "San Francisco",
+        "evidence": "16 open roles list San Francisco",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 16,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "London",
+        "evidence": "5 open roles list London",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "5",
+        "evidence": "5 open recruiting or talent roles, e.g. Early Career Recruiter; GTM Recruiter; Ops Recruiter",
+        "source_url": "https://jobs.ashbyhq.com/claylabs",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "We recently raised $115M at a $7.1B valuation.",
+        "evidence": "We recently raised $115M at a $7.1B valuation.",
+        "source_url": "https://www.clay.com/about",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-2",
+        "kind": "growth_news",
+        "value": "Clay allows employees to sell shares at a $5B valuation.",
+        "evidence": "Clay allows employees to sell shares at a $5B valuation.",
+        "source_url": "https://www.clay.com/about",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-3",
+        "kind": "growth_news",
+        "value": "Clay raises $100M Series C at a $3.1B valuation",
+        "evidence": "Clay raises $100M Series C at a $3.1B valuation",
+        "source_url": "https://www.clay.com/about",
+        "count": null,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 35,
+      "timing": 23,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 15,
+          "max_points": 25,
+          "reason": "57 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "10 teams hiring, largest: GTM - Sales, Engineering, People"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 5,
+          "max_points": 10,
+          "reason": "3 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 8,
+          "max_points": 20,
+          "reason": "Undated or older than 12 months: \"We recently raised $115M at a $7.1B valuation.\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "5 open recruiting or talent roles, e.g. Early Career Recruiter; GTM Recruiter; Ops Recruiter"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Monzo",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Greenhouse",
+        "evidence": "Careers page links to https://boards.greenhouse.io/monzo",
+        "source_url": "https://boards.greenhouse.io/monzo",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "65",
+        "evidence": "65 postings listed on the public Greenhouse job board",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 65,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "3",
+        "evidence": "Postings span 3 teams",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 3,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Tech",
+        "evidence": "36 open roles in Tech",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 36,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Business",
+        "evidence": "20 open roles in Business",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 20,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Operations",
+        "evidence": "9 open roles in Operations",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "7",
+        "evidence": "Postings list 7 distinct locations",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "Cardiff, London or Remote (UK)",
+        "evidence": "37 open roles list Cardiff, London or Remote (UK)",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 37,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "London",
+        "evidence": "15 open roles list London",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Barcelona",
+        "evidence": "9 open roles list Barcelona",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 9,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "Remote (UK)",
+        "evidence": "5 open roles list Remote (UK)",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Dublin",
+        "evidence": "5 open roles list Dublin",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "recent",
+        "kind": "recent_postings",
+        "value": "22",
+        "evidence": "22 of 65 dated postings were first published in the 30 days between 2026-11-13 and 2026-12-13",
+        "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/departments",
+        "count": 22,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 36,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 15,
+          "max_points": 25,
+          "reason": "65 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 6,
+          "max_points": 10,
+          "reason": "3 teams hiring, largest: Tech, Business, Operations"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "7 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Greenhouse"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 15,
+          "max_points": 15,
+          "reason": "22 of 65 postings (34%) first published in the 30 days before the snapshot"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Runway",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/runway-ml/1dba21b4-f123-442d-af97-d8060b7684c7",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml/1dba21b4-f123-442d-af97-d8060b7684c7",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "39",
+        "evidence": "39 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 39,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "11",
+        "evidence": "Postings span 11 teams",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Commercial",
+        "evidence": "8 open roles in Commercial",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 8,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Customer Experience",
+        "evidence": "7 open roles in Customer Experience",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 7,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Marketing & Creative",
+        "evidence": "5 open roles in Marketing & Creative",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Research",
+        "evidence": "5 open roles in Research",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "4 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 4,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "5",
+        "evidence": "Postings list 5 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "Remote",
+        "evidence": "31 open roles list Remote",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 31,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "New York, NY",
+        "evidence": "4 open roles list New York, NY",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 4,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Hybrid",
+        "evidence": "2 open roles list Hybrid",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 2,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "Onsite",
+        "evidence": "1 open roles list Onsite",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "London",
+        "evidence": "1 open roles list London",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "recruiting",
+        "kind": "recruiting_roles",
+        "value": "1",
+        "evidence": "1 open recruiting or talent role, e.g. Recruiting Coordinator",
+        "source_url": "https://jobs.ashbyhq.com/runway-ml",
+        "count": 1,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 35,
+      "timing": 15,
+      "grade": "B",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 10,
+          "max_points": 25,
+          "reason": "39 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "11 teams hiring, largest: Commercial, Customer Experience, Marketing & Creative"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "5 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 15,
+          "max_points": 15,
+          "reason": "1 open recruiting or talent role, e.g. Recruiting Coordinator"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Replit",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/replit/28a86e74-7c8e-48e5-971f-2aaac6a2e420",
+        "source_url": "https://jobs.ashbyhq.com/replit/28a86e74-7c8e-48e5-971f-2aaac6a2e420",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "36",
+        "evidence": "36 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 36,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "6",
+        "evidence": "Postings span 6 teams",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Engineering",
+        "evidence": "19 open roles in Engineering",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 19,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "GTM",
+        "evidence": "5 open roles in GTM",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "G&A",
+        "evidence": "4 open roles in G&A",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 4,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Corporate Affairs",
+        "evidence": "4 open roles in Corporate Affairs",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 4,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Brand & Creative",
+        "evidence": "2 open roles in Brand & Creative",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 2,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "6",
+        "evidence": "Postings list 6 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "Foster City, CA",
+        "evidence": "30 open roles list Foster City, CA",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 30,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Hybrid - Japan",
+        "evidence": "2 open roles list Hybrid - Japan",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 2,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Remote - United Kingdom",
+        "evidence": "1 open roles list Remote - United Kingdom",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "London Office",
+        "evidence": "1 open roles list London Office",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Remote - US",
+        "evidence": "1 open roles list Remote - US",
+        "source_url": "https://jobs.ashbyhq.com/replit",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "AI coding startup Replit is valued at $3 billion after a new funding round.",
+        "evidence": "AI coding startup Replit is valued at $3 billion after a new funding round.",
+        "source_url": "https://replit.com/news",
+        "count": null,
+        "date": "2025-09-11"
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 35,
+      "timing": 8,
+      "grade": "C",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 10,
+          "max_points": 25,
+          "reason": "36 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "6 teams hiring, largest: Engineering, GTM, G&A"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "6 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 8,
+          "max_points": 20,
+          "reason": "Undated or older than 12 months: \"AI coding startup Replit is valued at $3 billion after a new funding round.\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Writer",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/writer",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "49",
+        "evidence": "49 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 49,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "6",
+        "evidence": "Postings span 6 teams",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 6,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "Delivery & customer success",
+        "evidence": "16 open roles in Delivery & customer success",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 16,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Engineering, product & design",
+        "evidence": "16 open roles in Engineering, product & design",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 16,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Sales",
+        "evidence": "10 open roles in Sales",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 10,
+        "date": null
+      },
+      {
+        "id": "team-4",
+        "kind": "team",
+        "value": "Marketing",
+        "evidence": "4 open roles in Marketing",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 4,
+        "date": null
+      },
+      {
+        "id": "team-5",
+        "kind": "team",
+        "value": "Legal",
+        "evidence": "2 open roles in Legal",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 2,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "4",
+        "evidence": "Postings list 4 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 4,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "San Francisco, CA",
+        "evidence": "19 open roles list San Francisco, CA",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 19,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "London, UK",
+        "evidence": "14 open roles list London, UK",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 14,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "New York City, NY",
+        "evidence": "11 open roles list New York City, NY",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 11,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "Chicago, IL",
+        "evidence": "5 open roles list Chicago, IL",
+        "source_url": "https://jobs.ashbyhq.com/writer",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "Generative AI startup WRITER raises $200M at a $1.9B valuation",
+        "evidence": "Generative AI startup WRITER raises $200M at a $1.9B valuation",
+        "source_url": "https://writer.com/newsroom/",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-2",
+        "kind": "growth_news",
+        "value": "AI Startup WRITER Raises $100 Million To Take On ChatGPT Enterprise",
+        "evidence": "AI Startup WRITER Raises $100 Million To Take On ChatGPT Enterprise",
+        "source_url": "https://writer.com/newsroom/",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-3",
+        "kind": "growth_news",
+        "value": "WRITER raises $100M to bring its \u2018full stack\u2019 AI model Palmyra to more enterprises",
+        "evidence": "WRITER raises $100M to bring its \u2018full stack\u2019 AI model Palmyra to more enterprises",
+        "source_url": "https://writer.com/newsroom/",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "news-4",
+        "kind": "growth_news",
+        "value": "AI Startup WRITER Raises $100 Million to Pen Corporate Content",
+        "evidence": "AI Startup WRITER Raises $100 Million to Pen Corporate Content",
+        "source_url": "https://writer.com/newsroom/",
+        "count": null,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 30,
+      "timing": 8,
+      "grade": "C",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 10,
+          "max_points": 25,
+          "reason": "49 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 10,
+          "max_points": 10,
+          "reason": "6 teams hiring, largest: Delivery & customer success, Engineering, product & design, Sales"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 5,
+          "max_points": 10,
+          "reason": "4 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 8,
+          "max_points": 20,
+          "reason": "Undated or older than 12 months: \"Generative AI startup WRITER raises $200M at a $1.9B valuation\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Linear",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Ashby",
+        "evidence": "Careers page links to https://jobs.ashbyhq.com/linear/6dd5500a-4bd4-4f57-ba09-7b07acefecf4",
+        "source_url": "https://jobs.ashbyhq.com/linear/6dd5500a-4bd4-4f57-ba09-7b07acefecf4",
+        "count": null,
+        "date": null
+      },
+      {
+        "id": "roles",
+        "kind": "open_roles",
+        "value": "30",
+        "evidence": "30 postings listed on the public Ashby job board",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 30,
+        "date": null
+      },
+      {
+        "id": "team-count",
+        "kind": "team_count",
+        "value": "3",
+        "evidence": "Postings span 3 teams",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 3,
+        "date": null
+      },
+      {
+        "id": "team-1",
+        "kind": "team",
+        "value": "GTM",
+        "evidence": "16 open roles in GTM",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 16,
+        "date": null
+      },
+      {
+        "id": "team-2",
+        "kind": "team",
+        "value": "Product",
+        "evidence": "13 open roles in Product",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 13,
+        "date": null
+      },
+      {
+        "id": "team-3",
+        "kind": "team",
+        "value": "Operations",
+        "evidence": "1 open roles in Operations",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "loc-count",
+        "kind": "location_count",
+        "value": "5",
+        "evidence": "Postings list 5 distinct locations",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "loc-1",
+        "kind": "location",
+        "value": "North America",
+        "evidence": "15 open roles list North America",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 15,
+        "date": null
+      },
+      {
+        "id": "loc-2",
+        "kind": "location",
+        "value": "Europe",
+        "evidence": "8 open roles list Europe",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 8,
+        "date": null
+      },
+      {
+        "id": "loc-3",
+        "kind": "location",
+        "value": "Singapore",
+        "evidence": "5 open roles list Singapore",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 5,
+        "date": null
+      },
+      {
+        "id": "loc-4",
+        "kind": "location",
+        "value": "London",
+        "evidence": "1 open roles list London",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 1,
+        "date": null
+      },
+      {
+        "id": "loc-5",
+        "kind": "location",
+        "value": "Australia",
+        "evidence": "1 open roles list Australia",
+        "source_url": "https://jobs.ashbyhq.com/linear",
+        "count": 1,
+        "date": null
+      }
+    ],
+    "notes": [],
+    "score": {
+      "fit": 31,
+      "timing": 0,
+      "grade": "C",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 10,
+          "max_points": 25,
+          "reason": "30 open roles on the public job board"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 6,
+          "max_points": 10,
+          "reason": "3 teams hiring, largest: GTM, Product, Operations"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 10,
+          "max_points": 10,
+          "reason": "5 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Ashby"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Airwallex",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "Airwallex Secures $320 Million in Series H Funding, Valuation Hits $11 Billion",
+        "evidence": "Airwallex Secures $320 Million in Series H Funding, Valuation Hits $11 Billion",
+        "source_url": "https://www.airwallex.com/global/newsroom",
+        "count": null,
+        "date": "2026-06-25"
+      },
+      {
+        "id": "news-2",
+        "kind": "growth_news",
+        "value": "Airwallex acquires Leapfin, expanding financial lifecycle capabilities",
+        "evidence": "Airwallex acquires Leapfin, expanding financial lifecycle capabilities",
+        "source_url": "https://www.airwallex.com/global/newsroom",
+        "count": null,
+        "date": "2026-06-04"
+      },
+      {
+        "id": "news-3",
+        "kind": "growth_news",
+        "value": "Airwallex acquires Leapfin to automate revenue recognition and reconciliation, helping global finance teams close the books faster.",
+        "evidence": "Airwallex acquires Leapfin to automate revenue recognition and reconciliation, helping global finance teams close the books faster.",
+        "source_url": "https://www.airwallex.com/global/newsroom",
+        "count": null,
+        "date": "2026-06-04"
+      },
+      {
+        "id": "news-4",
+        "kind": "growth_news",
+        "value": "Airwallex acquires Paynuri to unlock global opportunities for Korean businesses",
+        "evidence": "Airwallex acquires Paynuri to unlock global opportunities for Korean businesses",
+        "source_url": "https://www.airwallex.com/global/newsroom",
+        "count": null,
+        "date": "2026-01-21"
+      }
+    ],
+    "notes": [
+      "No ATS link visible on the careers page; open roles unknown."
+    ],
+    "score": {
+      "fit": 0,
+      "timing": 20,
+      "grade": "C",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 0,
+          "max_points": 25,
+          "reason": "Open roles unknown (no readable job board linked from careers page)"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 0,
+          "max_points": 10,
+          "reason": "0 teams hiring"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 0,
+          "max_points": 10,
+          "reason": "0 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 0,
+          "max_points": 5,
+          "reason": "No ATS link visible on careers page"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 20,
+          "max_points": 20,
+          "reason": "Dated 2026-06-25: \"Airwallex Secures $320 Million in Series H Funding, Valuation Hits $11 Billion\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Stripe",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "news-1",
+        "kind": "growth_news",
+        "value": "Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former employees",
+        "evidence": "Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former employees",
+        "source_url": "https://stripe.com/gb/newsroom",
+        "count": null,
+        "date": null
+      }
+    ],
+    "notes": [
+      "No ATS link visible on the careers page; open roles unknown."
+    ],
+    "score": {
+      "fit": 0,
+      "timing": 8,
+      "grade": "C",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 0,
+          "max_points": 25,
+          "reason": "Open roles unknown (no readable job board linked from careers page)"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 0,
+          "max_points": 10,
+          "reason": "0 teams hiring"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 0,
+          "max_points": 10,
+          "reason": "0 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 0,
+          "max_points": 5,
+          "reason": "No ATS link visible on careers page"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 8,
+          "max_points": 20,
+          "reason": "Undated or older than 12 months: \"Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to current and former e...\""
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Retool",
+    "snapshot_date": "2026-12-13",
+    "signals": [
+      {
+        "id": "ats",
+        "kind": "ats",
+        "value": "Gem",
+        "evidence": "Careers page links to https://jobs.gem.com/retool/4003629005",
+        "source_url": "https://jobs.gem.com/retool/4003629005",
+        "count": null,
+        "date": null
+      }
+    ],
+    "notes": [
+      "Gem board seen but not readable; open roles unknown."
+    ],
+    "score": {
+      "fit": 5,
+      "timing": 0,
+      "grade": "C",
+      "lines": [
+        {
+          "axis": "fit",
+          "criterion": "Open roles",
+          "points": 0,
+          "max_points": 25,
+          "reason": "Open roles unknown (no readable job board linked from careers page)"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Teams hiring",
+          "points": 0,
+          "max_points": 10,
+          "reason": "0 teams hiring"
+        },
+        {
+          "axis": "fit",
+          "criterion": "Distinct locations",
+          "points": 0,
+          "max_points": 10,
+          "reason": "0 distinct locations in postings"
+        },
+        {
+          "axis": "fit",
+          "criterion": "ATS visible",
+          "points": 5,
+          "max_points": 5,
+          "reason": "Careers page links to Gem"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Growth or funding news",
+          "points": 0,
+          "max_points": 20,
+          "reason": "No growth or funding news found on about, press or blog pages"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Hiring recruiters",
+          "points": 0,
+          "max_points": 15,
+          "reason": "No open recruiting or talent roles found"
+        },
+        {
+          "axis": "timing",
+          "criterion": "Postings in last 30 days",
+          "points": 0,
+          "max_points": 15,
+          "reason": "Posting dates not available from this job board"
+        }
+      ]
+    }
+  }
+]

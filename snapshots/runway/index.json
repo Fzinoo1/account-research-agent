@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Runway",
+    "website": "https://runwayml.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://runwayml.com",
+      "final_url": "https://runway.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:18+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-d61700194c.html"
+    },
+    {
+      "url": "https://runwayml.com/careers",
+      "final_url": "https://runway.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:19+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-fb92babba0.html"
+    },
+    {
+      "url": "https://runwayml.com/about",
+      "final_url": "https://runway.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:20+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-d9240a7151.html"
+    },
+    {
+      "url": "https://runwayml.com/news",
+      "final_url": "https://runway.com/news",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:21+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-2eb16c1e42.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/runway-ml",
+      "final_url": "https://jobs.ashbyhq.com/runway-ml",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:22+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-9726872a5a.json"
+    }
+  ]
+}

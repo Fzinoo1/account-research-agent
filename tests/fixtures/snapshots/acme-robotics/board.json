@@ -1,0 +1,292 @@
+{
+ "departments": [
+  {
+   "id": 10,
+   "name": "R&D",
+   "parent_id": null,
+   "child_ids": [
+    11
+   ],
+   "jobs": []
+  },
+  {
+   "id": 11,
+   "name": "Robotics Engineering",
+   "parent_id": 10,
+   "child_ids": [],
+   "jobs": [
+    {
+     "id": 2,
+     "title": "Software Engineer, Robotics 0",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/2"
+    },
+    {
+     "id": 3,
+     "title": "Software Engineer, Robotics 1",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/3"
+    },
+    {
+     "id": 4,
+     "title": "Software Engineer, Robotics 2",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/4"
+    },
+    {
+     "id": 5,
+     "title": "Software Engineer, Robotics 3",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/5"
+    },
+    {
+     "id": 6,
+     "title": "Software Engineer, Robotics 4",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/6"
+    },
+    {
+     "id": 7,
+     "title": "Software Engineer, Robotics 5",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/7"
+    },
+    {
+     "id": 8,
+     "title": "Software Engineer, Robotics 6",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/8"
+    },
+    {
+     "id": 9,
+     "title": "Software Engineer, Robotics 7",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-11-20T09:00:00-05:00",
+     "first_published": "2026-11-20T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/9"
+    },
+    {
+     "id": 10,
+     "title": "Software Engineer, Robotics 8",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-08-01T09:00:00-05:00",
+     "first_published": "2026-08-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/10"
+    },
+    {
+     "id": 11,
+     "title": "Software Engineer, Robotics 9",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-08-01T09:00:00-05:00",
+     "first_published": "2026-08-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/11"
+    },
+    {
+     "id": 12,
+     "title": "Software Engineer, Robotics 10",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-08-01T09:00:00-05:00",
+     "first_published": "2026-08-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/12"
+    },
+    {
+     "id": 13,
+     "title": "Software Engineer, Robotics 11",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-08-01T09:00:00-05:00",
+     "first_published": "2026-08-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/13"
+    },
+    {
+     "id": 14,
+     "title": "Software Engineer, Robotics 12",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-08-01T09:00:00-05:00",
+     "first_published": "2026-08-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/14"
+    },
+    {
+     "id": 15,
+     "title": "Software Engineer, Robotics 13",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-08-01T09:00:00-05:00",
+     "first_published": "2026-08-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/15"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Sales",
+   "parent_id": null,
+   "child_ids": [],
+   "jobs": [
+    {
+     "id": 16,
+     "title": "Account Executive 0",
+     "location": {
+      "name": "New York, NY \u2022 Remote - US"
+     },
+     "updated_at": "2026-11-25T09:00:00-05:00",
+     "first_published": "2026-11-25T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/16"
+    },
+    {
+     "id": 17,
+     "title": "Account Executive 1",
+     "location": {
+      "name": "New York, NY \u2022 Remote - US"
+     },
+     "updated_at": "2026-11-25T09:00:00-05:00",
+     "first_published": "2026-11-25T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/17"
+    },
+    {
+     "id": 18,
+     "title": "Account Executive 2",
+     "location": {
+      "name": "New York, NY \u2022 Remote - US"
+     },
+     "updated_at": "2026-06-01T09:00:00-05:00",
+     "first_published": "2026-06-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/18"
+    },
+    {
+     "id": 19,
+     "title": "Account Executive 3",
+     "location": {
+      "name": "New York, NY \u2022 Remote - US"
+     },
+     "updated_at": "2026-06-01T09:00:00-05:00",
+     "first_published": "2026-06-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/19"
+    },
+    {
+     "id": 20,
+     "title": "Account Executive 4",
+     "location": {
+      "name": "New York, NY \u2022 Remote - US"
+     },
+     "updated_at": "2026-06-01T09:00:00-05:00",
+     "first_published": "2026-06-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/20"
+    },
+    {
+     "id": 21,
+     "title": "Account Executive 5",
+     "location": {
+      "name": "New York, NY \u2022 Remote - US"
+     },
+     "updated_at": "2026-06-01T09:00:00-05:00",
+     "first_published": "2026-06-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/21"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Operations",
+   "parent_id": null,
+   "child_ids": [],
+   "jobs": [
+    {
+     "id": 22,
+     "title": "Warehouse Operations Lead",
+     "location": {
+      "name": "Lyon, France"
+     },
+     "updated_at": "2026-09-01T09:00:00-05:00",
+     "first_published": "2026-09-01T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/22"
+    },
+    {
+     "id": 23,
+     "title": "Senior Technical Recruiter",
+     "location": {
+      "name": "London, UK"
+     },
+     "updated_at": "2026-11-28T09:00:00-05:00",
+     "first_published": "2026-11-28T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/23"
+    },
+    {
+     "id": 24,
+     "title": "Recruiting Coordinator",
+     "location": {
+      "name": "Berlin, Germany"
+     },
+     "updated_at": "2026-11-29T09:00:00-05:00",
+     "first_published": "2026-11-29T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/24"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Design",
+   "parent_id": null,
+   "child_ids": [],
+   "jobs": [
+    {
+     "id": 25,
+     "title": "Product Designer",
+     "location": {
+      "name": "Amsterdam, Netherlands"
+     },
+     "updated_at": "2026-10-10T09:00:00-05:00",
+     "first_published": "2026-10-10T09:00:00-05:00",
+     "absolute_url": "https://job-boards.greenhouse.io/acmerobotics/jobs/25"
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "name": "No Department",
+   "parent_id": null,
+   "child_ids": [],
+   "jobs": []
+  }
+ ]
+}

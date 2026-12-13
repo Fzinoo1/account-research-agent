@@ -1,0 +1,95 @@
+{
+  "account": {
+    "name": "Ramp",
+    "website": "https://ramp.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://ramp.com",
+      "final_url": "https://ramp.com/en-gb/",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:37+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-f3507aa842.html"
+    },
+    {
+      "url": "https://ramp.com/careers",
+      "final_url": "https://ramp.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:39+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-84a6bfb95b.html"
+    },
+    {
+      "url": "https://ramp.com/about",
+      "final_url": "https://ramp.com/about",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:39+00:00",
+      "error": "",
+      "kind": "about"
+    },
+    {
+      "url": "https://ramp.com/company",
+      "final_url": "https://ramp.com/company",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:40+00:00",
+      "error": "",
+      "kind": "about"
+    },
+    {
+      "url": "https://ramp.com/about-us",
+      "final_url": "https://ramp.com/about-us",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:41+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-c4b2e3389b.html"
+    },
+    {
+      "url": "https://ramp.com/newsroom",
+      "final_url": "https://ramp.com/newsroom",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:42+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://ramp.com/press",
+      "final_url": "https://ramp.com/press",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:44+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-53a9e99ad0.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/ramp",
+      "final_url": "https://jobs.ashbyhq.com/ramp",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:44+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-c29ff9b511.json"
+    }
+  ]
+}

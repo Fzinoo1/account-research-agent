@@ -1,0 +1,1072 @@
+[
+  {
+    "company": "Anthropic",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Figma",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Ramp",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Mistral AI",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 67,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 71,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 60,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 31,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "OpenAI",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 73,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Sierra",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Scale AI",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 67,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 71,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 61,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 31,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Supabase",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 66,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Vercel",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Cohere",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Notion",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Clay",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 71,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 60,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Monzo",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 58,
+        "signal_ids": [
+          "recent"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Runway",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 59,
+        "signal_ids": [
+          "recruiting"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Replit",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 66,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Writer",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 73,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 62,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Linear",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 65,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "team-1",
+          "roles",
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 60,
+        "signal_ids": [
+          "loc-count",
+          "loc-1",
+          "loc-2"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 30,
+        "signal_ids": [
+          "roles",
+          "team-count"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Airwallex",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 64,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 57,
+        "signal_ids": [
+          "news-2"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 70,
+        "signal_ids": [
+          "news-3"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 33,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Stripe",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 68,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 69,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 38,
+        "signal_ids": [
+          "news-1"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  },
+  {
+    "company": "Retool",
+    "drafts": [
+      {
+        "channel": "email",
+        "variant": "A",
+        "passed": true,
+        "failures": [],
+        "word_count": 57,
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "B",
+        "passed": true,
+        "failures": [],
+        "word_count": 56,
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "email",
+        "variant": "C",
+        "passed": true,
+        "failures": [],
+        "word_count": 57,
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "template"
+      },
+      {
+        "channel": "linkedin",
+        "variant": "note",
+        "passed": true,
+        "failures": [],
+        "word_count": 27,
+        "signal_ids": [
+          "ats"
+        ],
+        "writer": "template"
+      }
+    ],
+    "log": []
+  }
+]

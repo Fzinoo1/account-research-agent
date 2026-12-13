@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Linear",
+    "website": "https://linear.app",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://linear.app",
+      "final_url": "https://linear.app",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:08+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-521f3583da.html"
+    },
+    {
+      "url": "https://linear.app/careers",
+      "final_url": "https://linear.app/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:09+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-4e6d1ffe7e.html"
+    },
+    {
+      "url": "https://linear.app/about",
+      "final_url": "https://linear.app/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:10+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-4fc1ee75a5.html"
+    },
+    {
+      "url": "https://linear.app/newsroom",
+      "final_url": "https://linear.app/newsroom",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:11+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-ac06ff4e41.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/linear",
+      "final_url": "https://jobs.ashbyhq.com/linear",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:11+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-432d1c66bb.json"
+    }
+  ]
+}

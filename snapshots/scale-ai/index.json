@@ -1,0 +1,86 @@
+{
+  "account": {
+    "name": "Scale AI",
+    "website": "https://scale.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://scale.com",
+      "final_url": "https://scale.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:06+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-e2674dd6cd.html"
+    },
+    {
+      "url": "https://scale.com/careers",
+      "final_url": "https://scale.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:07+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-e469fc0f19.html"
+    },
+    {
+      "url": "https://scale.com/about",
+      "final_url": "https://scale.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:08+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-5de1bdc4e2.html"
+    },
+    {
+      "url": "https://scale.com/newsroom",
+      "final_url": "https://scale.com/newsroom",
+      "status": 404,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:09+00:00",
+      "error": "",
+      "kind": "press"
+    },
+    {
+      "url": "https://scale.com/press",
+      "final_url": "https://scale.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:11+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-67280384d8.html"
+    },
+    {
+      "url": "https://labs.scale.com/jobs",
+      "final_url": "https://labs.scale.com/jobs",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:12+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-2e61a81570.html"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+      "final_url": "https://boards-api.greenhouse.io/v1/boards/scaleai/departments",
+      "status": 200,
+      "content_type": "application/json",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:42:12+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-a9434486ec.json"
+    }
+  ]
+}

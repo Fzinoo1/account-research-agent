@@ -1,0 +1,65 @@
+{
+  "account": {
+    "name": "Stripe",
+    "website": "https://stripe.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://stripe.com",
+      "final_url": "https://stripe.com/gb",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:28+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-2e3b87c66f.html"
+    },
+    {
+      "url": "https://stripe.com/gb/careers",
+      "final_url": "https://stripe.com/gb/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:29+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-ff2b6c1d03.html"
+    },
+    {
+      "url": "https://stripe.com/gb/about",
+      "final_url": "https://stripe.com/gb/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:30+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-198cb9aefb.html"
+    },
+    {
+      "url": "https://stripe.com/gb/newsroom",
+      "final_url": "https://stripe.com/gb/newsroom",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:31+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-f9f8e41c1a.html"
+    },
+    {
+      "url": "https://stripe.com/gb/careers/search",
+      "final_url": "https://stripe.com/careers/search",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:33+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-577a291284.html"
+    }
+  ]
+}

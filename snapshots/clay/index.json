@@ -1,0 +1,76 @@
+{
+  "account": {
+    "name": "Clay",
+    "website": "https://www.clay.com",
+    "careers_url": ""
+  },
+  "user_agent": "account-research-agent/0.1 (+https://github.com/Fzinoo1/account-research-agent; public pages only; respects robots.txt)",
+  "pages": [
+    {
+      "url": "https://www.clay.com",
+      "final_url": "https://www.clay.com",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:02+00:00",
+      "error": "",
+      "kind": "home",
+      "file": "home-d37e5d3c42.html"
+    },
+    {
+      "url": "https://www.clay.com/careers",
+      "final_url": "https://www.clay.com/careers",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:03+00:00",
+      "error": "",
+      "kind": "careers",
+      "file": "careers-e7efb62bd5.html"
+    },
+    {
+      "url": "https://www.clay.com/about",
+      "final_url": "https://www.clay.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:04+00:00",
+      "error": "",
+      "kind": "about",
+      "file": "about-a9f1afffbb.html"
+    },
+    {
+      "url": "https://www.clay.com/press",
+      "final_url": "https://www.clay.com/press",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:05+00:00",
+      "error": "",
+      "kind": "press",
+      "file": "press-d36eabd954.html"
+    },
+    {
+      "url": "https://www.clay.com/jobs",
+      "final_url": "https://www.clay.com/jobs",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:06+00:00",
+      "error": "",
+      "kind": "careers_listing",
+      "file": "careers_listing-65875fdb33.html"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/claylabs",
+      "final_url": "https://jobs.ashbyhq.com/claylabs",
+      "status": 200,
+      "content_type": "text/html",
+      "robots_allowed": true,
+      "fetched_at": "2026-12-13T07:43:07+00:00",
+      "error": "",
+      "kind": "job_board",
+      "file": "job_board-43561587ca.json"
+    }
+  ]
+}
