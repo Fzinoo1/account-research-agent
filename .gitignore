@@ -7,3 +7,4 @@ __pycache__/
 .env
 output/
 snapshots/.one/
+.DS_Store
