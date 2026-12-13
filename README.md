@@ -155,10 +155,15 @@ email it replaces, with a one-line note on what I changed and why, and the quali
 result for both. My text is stored exactly as written in `picks.json`, with `[first name]`
 left as a placeholder.
 
-Four of the five pass. The Anthropic email fails one rule: "Worth 15 minutes?" contains the
-number 15, which is not in Anthropic's research. The check treats every number as a claim
-about the company, so a meeting length counts too. I have left the text as it is and kept
-the failure on record.
+All five pass. Three were revised after review, and the notes for Monzo and Notion record why:
+
+- Monzo: the first version placed the new roles in London, Barcelona and Dublin, but those
+  cities come from all 65 roles, not the 22 new ones. The phrase was removed.
+- Notion: the first version called Singapore and Tokyo new regions, which the research does
+  not say. The paragraph was rewritten.
+- Anthropic: the first version failed the check because "Worth 15 minutes?" contains the
+  number 15, which is not in the research. The check treats every number as a claim about
+  the company, so a meeting length counts too. It now reads "Worth a short call?".
 
 To re-run the check on the picks: `python -m account_research picks`.
 

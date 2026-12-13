@@ -6,7 +6,7 @@ Replaces generated Email A.
 
 ## My version
 
-_QA: FAIL: unsupported: number 15 is not in the research | 54 words | signals: roles, recruiting, recent, ats_
+_QA: PASS | 55 words | signals: roles, recruiting, recent, ats_
 
 ```text
 Subject: 17 recruiting roles, 718 openings
@@ -14,7 +14,7 @@ Subject: 17 recruiting roles, 718 openings
 Hi [first name],
 Anthropic has 718 open roles on Greenhouse, and 17 of them are in recruiting. 207 went live in the last 30 days.
 Until those 17 seats are filled, who is doing the screening and scheduling? That's the work our AI takes on.
-Worth 15 minutes?
+Worth a short call?
 Fred
 ```
 

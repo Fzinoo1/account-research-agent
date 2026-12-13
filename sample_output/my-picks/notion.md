@@ -2,18 +2,18 @@
 
 Replaces generated Email A.
 
-**What I changed and why:** Put Singapore and Tokyo in the subject and added the 69 Sales roles, so the offer is framed around new recruiters starting with a backlog.
+**What I changed and why:** Put Singapore and Tokyo in the subject and added the 69 Sales roles, so the offer is about the screening and scheduling that still has to happen until those recruiters start. The first version overstated what the research showed: it called Singapore and Tokyo new regions, which the research does not say. Corrected after review.
 
 ## My version
 
-_QA: PASS | 59 words | signals: recruiting, team-1_
+_QA: PASS | 55 words | signals: recruiting, team-1_
 
 ```text
 Subject: GTM recruiters in Singapore and Tokyo
 
 Hi [first name],
 Notion is hiring GTM Recruiters in Singapore and Tokyo, with 69 Sales roles open.
-New recruiters in new regions start with a backlog. Our AI screens applicants against your criteria and books interviews, so they don't have to clear it by hand.
+Until those recruiters start, someone still has to screen and schedule for those roles. Our AI screens applicants against your criteria and books interviews.
 Would that be worth a short call?
 Fred
 ```

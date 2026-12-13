@@ -2,17 +2,17 @@
 
 Replaces generated Email A.
 
-**What I changed and why:** Turned 22 of 65 into 'a third of the board' and swapped the product description for a question about whether screening or scheduling slips first, so the reader answers about their own team.
+**What I changed and why:** Turned 22 of 65 into 'a third of the board' and swapped the product description for a question about whether screening or scheduling slips first, so the reader answers about their own team. The first version overstated what the research showed: it placed the new roles in London, Barcelona and Dublin, but those cities come from all 65 roles. Corrected after review.
 
 ## My version
 
-_QA: PASS | 61 words | signals: recent, roles, loc-2, loc-3, loc-5_
+_QA: PASS | 56 words | signals: recent, roles_
 
 ```text
 Subject: 22 new roles in a month
 
 Hi [first name],
-22 of Monzo's 65 open roles were posted in the last 30 days. That's a third of the board arriving at once, across London, Barcelona and Dublin.
+22 of Monzo's 65 open roles were posted in the last 30 days. That's a third of the board arriving at once.
 When hiring jumps like that, which slips first for your team: screening or scheduling? We build AI that handles both.
 Happy to show you.
 Fred
