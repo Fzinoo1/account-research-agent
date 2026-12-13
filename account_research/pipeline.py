@@ -24,6 +24,10 @@ def draft_account(res: Research, use_llm: bool = False, client=None) -> Tuple[
     if use_llm and template:
         try:
             got = llm.draft_with_claude(res, client=client)
+        except llm.ClaudeDeclined as e:
+            got = None
+            log.append(f"Claude declined the request (category: {e}); skipped the Claude "
+                       "writer for this account and used template drafts.")
         except Exception as e:  # network or API error: keep the template drafts
             got = None
             log.append(f"Claude writer error ({type(e).__name__}); used template drafts.")

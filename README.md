@@ -78,12 +78,13 @@ ANTHROPIC_API_KEY=your-key
 ```
 
 and add `--llm` to `run` or `one`. The tool then calls `claude-sonnet-5-5` with only the
-account's extracted signals (never the raw pages) and does not set a temperature. It turns on
-the API's server-side refusal fallback, so a declined request is retried on another model.
-Every draft Claude returns still goes through the same quality check. A draft that fails is
+account's extracted signals (never the raw pages) and does not set a temperature. There is
+no refusal fallback: if Claude declines a request, the tool does not retry it on another
+model. It logs the decline in that account's messages file, skips the Claude writer for that
+account and keeps the template drafts. Every draft Claude returns still goes through the same quality check. A draft that fails is
 replaced by the template draft, and the messages file records why, with the rejected text.
-Each draft is labelled with the writer that produced it: the model that answered, or
-`template`. With `--llm`, the template drafts are also written to `messages_template/` so the
+Each draft is labelled with the writer that produced it: the model named in the response,
+or `template`. With `--llm`, the template drafts are also written to `messages_template/` so the
 two can be compared.
 
 Claude's drafts change from run to run, so an `--llm` run cannot be reproduced exactly.
@@ -101,9 +102,9 @@ snapshots of their public pages taken on 2026-12-13 (kept in `snapshots/`):
 - `drafts.json`: the text of every draft in `messages/`, with its writer and the writer log
 - `qa_report.json`: every QA result; `research.json`: every signal and score line
 
-Claude wrote 72 of the 80 drafts in `messages/`. The other 8 failed the quality check and
-were replaced by the template draft: 4 for Stripe, 2 for Writer, and 1 each for Ramp and
-Airwallex. The rejected text is shown at the end of each company's messages file. All 80
+Claude declined none of the 20 requests. It wrote 70 of the 80 drafts in `messages/`. The
+other 10 failed the quality check and were replaced by the template draft: 4 for Stripe, 2
+for Airwallex, and 1 each for Vercel, Runway, Writer and Linear. The rejected text is shown at the end of each company's messages file. All 80
 drafts in `messages/` and all 80 in `messages_template/` pass the check.
 
 The tests cover both sets without a network or key. The template drafts, briefs, ranking and
@@ -192,13 +193,15 @@ points that a person with more context would give them.
   anything the company has said about its problems. Treat them as things to ask about.
 - **The quality check is mechanical.** It catches missing facts, unsupported numbers, wrong
   vendor or round names, length and banned phrases. It cannot judge tone, and a sentence
-  can still be misleading without breaking a rule. A person still needs to read every draft.
+  can still be misleading without breaking a rule. In the sample, one Scale AI draft passed
+  but misreads the job title "Growth Recruiter, High Volume - Contract" as "a Growth
+  Recruiter on a high volume contract". A person still needs to read every draft.
 - **The quality check also rejects some good drafts.** It matches the research word for word,
-  so a fair paraphrase can fail. Of the 8 Claude drafts it rejected in the sample, several
-  stated a real fact in different words ("four locations" for "4", "$200M" for "$200
-  million"). Two Stripe drafts also failed the funding rule, only because "first-round screening"
-  contains the word "round". One Airwallex draft failed for "unlock", a word taken from
-  Airwallex's own news. The check is built to reject in doubt, so these drafts fall back to
+  so a fair paraphrase can fail. Of the 10 Claude drafts it rejected in the sample, most
+  stated a real fact in different words: "three" or "one" written out instead of the
+  number, "$200M" for "$200 million", or a reworded Stripe or Airwallex news item. One Linear
+  draft failed the funding rule only because "first-round screening" contains the word
+  "round". One Airwallex draft failed for "unlock", a word taken from Airwallex's own news. The check is built to reject in doubt, so these drafts fall back to
   the template rather than going out unchecked.
 
 ## Project layout

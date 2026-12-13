@@ -79,27 +79,40 @@ def signals_payload(res: Research) -> str:
     }, indent=2)
 
 
+class ClaudeDeclined(Exception):
+    """The model declined the request (stop_reason "refusal"). Not retried elsewhere."""
+
+    def __init__(self, category: Optional[str] = None):
+        self.category = category
+        super().__init__(category or "no category given")
+
+
 def draft_with_claude(res: Research, client=None) -> Optional[List[Draft]]:
-    """Return Claude's drafts, or None if the model declined or returned nothing usable."""
+    """Return Claude's drafts, or None if the reply was cut off or unusable.
+
+    Raises ClaudeDeclined if the model declines. There is no refusal fallback: a declined
+    request is not retried on another model.
+    """
     client = client or make_client()
-    response = client.beta.messages.create(
+    response = client.messages.create(
         model=MODEL,
         max_tokens=8000,  # room for adaptive thinking plus four short drafts
         # No temperature: the user asked for the model default.
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         system=SYSTEM,
         output_config={"format": {"type": "json_schema", "schema": SCHEMA}},
         messages=[{"role": "user", "content": "SIGNALS:\n" + signals_payload(res)}],
     )
-    if response.stop_reason in ("refusal", "max_tokens"):
+    if response.stop_reason == "refusal":
+        details = getattr(response, "stop_details", None)
+        raise ClaudeDeclined(getattr(details, "category", None))
+    if response.stop_reason == "max_tokens":
         return None
     text = next((b.text for b in response.content if b.type == "text"), "")
     try:
         data = json.loads(text)
     except json.JSONDecodeError:
         return None
-    # Record the model that actually answered: a refusal fallback may route to another one.
+    # Record the model named in the response.
     writer = getattr(response, "model", None) or MODEL
     return [Draft(channel=d["channel"], variant=d["variant"], subject=d["subject"],
                   body=d["body"].strip(), signal_ids=list(d["signal_ids"]), writer=writer)

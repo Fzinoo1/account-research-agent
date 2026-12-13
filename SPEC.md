@@ -148,10 +148,11 @@ Two writers share one interface:
 - **Template writer** (default, offline, deterministic): fills plain templates from Signals.
 - **Claude writer** (when `ANTHROPIC_API_KEY` is set in `.env` and `--llm` is passed): calls
   `claude-sonnet-5-5` with the account's Signals and asks for JSON drafts that cite Signal ids.
-  No temperature is set. The API's server-side refusal fallback is turned on. Output still
-  goes through the same QA, and any draft that fails is replaced by the template draft; the
-  failure and the rejected text are logged. Each draft records its writer (the model that
-  answered, or `template`). With `--llm` the template drafts are also written to
+  No temperature is set. There is no refusal fallback: if the model declines (stop reason
+  `refusal`), the request is not retried on another model; the decline is logged and that
+  account keeps its template drafts. Output still goes through the same QA, and any draft that fails is replaced by the template draft; the
+  failure and the rejected text are logged. Each draft records its writer (the model named
+  in the response, or `template`). With `--llm` the template drafts are also written to
   `messages_template/` for comparison.
 
 ### 6. Quality check (`qa.py`)

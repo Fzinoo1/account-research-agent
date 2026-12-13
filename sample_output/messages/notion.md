@@ -4,36 +4,36 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 45 words | signals: recruiting | writer: claude-sonnet-5-5_
+_QA: PASS | 61 words | signals: recruiting | writer: claude-sonnet-5-5_
 
-**Subject:** Recruiting roles at Notion
+**Subject:** 11 open recruiting roles at Notion
 
-Notion has 11 open recruiting or talent roles, including GTM Recruiters in Singapore and Tokyo. Our software screens applicants against role criteria and books interviews, which could ease the load on that hiring. Would a short call be useful?
+Notion has 11 open recruiting or talent roles, including GTM Recruiter posts in Singapore and Tokyo. We make software that screens applicants against role criteria and books interviews, so recruiters can spend more of their time talking to candidates. Would a short call to see how it could fit your team be useful?
 
 [Your name]
 
 ## Email B
 
-_QA: PASS | 50 words | signals: roles, team-count, ats | writer: claude-sonnet-5-5_
+_QA: PASS | 57 words | signals: roles, team-1, ats | writer: claude-sonnet-5-5_
 
-**Subject:** 172 open roles on Ashby
+**Subject:** Screening 172 open roles
 
-Notion's public Ashby job board lists 172 open roles across 15 teams. Each team is likely to screen against different criteria. Our software screens applicants against role criteria and books interviews. Would it be worth a short call to see how it works?
+Notion's public Ashby board lists 172 open roles, 69 of them in Sales. That is a lot of applicants to screen. Our software checks applicants against role criteria and books interviews for those who match. Would you be open to a short call to compare it with your current screening process?
 
 [Your name]
 
 ## Email C
 
-_QA: PASS | 43 words | signals: loc-count, loc-2, loc-3, loc-5 | writer: claude-sonnet-5-5_
+_QA: PASS | 56 words | signals: loc-count, loc-1, loc-2 | writer: claude-sonnet-5-5_
 
 **Subject:** Hiring across 11 locations
 
-Notion's open roles list 11 distinct locations, including Dublin, Tokyo and Singapore. Screening and scheduling across that spread takes effort. We screen applicants against role criteria and book interviews. Would a short call be worth your time?
+Notion's open roles list 11 distinct locations, with 68 roles in San Francisco and 32 in Dublin. Our software screens applicants against role criteria and books interviews, which may help keep screening consistent across offices. Is that something your recruiting team is looking at? I can share how it works.
 
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 35 words | signals: team-1, ats | writer: claude-sonnet-5-5_
+_QA: PASS | 36 words | signals: team-count, team-1, team-3 | writer: claude-sonnet-5-5_
 
-Notion has 69 open roles in Sales on its Ashby board. I work with software that screens applicants against role criteria and books interviews. Happy to share how it works if that would be useful.
+Notion's open roles span 15 teams, from Sales to Engineering. I work on software that screens applicants against role criteria and books interviews. Open to a short chat about how screening works across that many teams?

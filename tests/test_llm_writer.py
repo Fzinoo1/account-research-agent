@@ -11,7 +11,7 @@ class FakeClient:
         payload = json.dumps({"drafts": drafts})
         self.response = SimpleNamespace(
             stop_reason=stop_reason, content=[SimpleNamespace(type="text", text=payload)])
-        self.beta = SimpleNamespace(messages=SimpleNamespace(create=self._create))
+        self.messages = SimpleNamespace(create=self._create)
 
     def _create(self, **kwargs):
         self.calls.append(kwargs)
@@ -46,8 +46,19 @@ def test_passing_llm_draft_kept_failing_one_replaced(acme):
     assert any("B failed QA" in x for x in log)
 
 
-def test_refusal_falls_back_to_templates(acme):
-    checked, log = draft_account(acme, use_llm=True,
-                                 client=FakeClient([GOOD_A], stop_reason="refusal"))
+def test_no_refusal_fallback_in_request(acme):
+    client = FakeClient([GOOD_A])
+    llm.draft_with_claude(acme, client=client)
+    call = client.calls[0]
+    assert "fallbacks" not in call
+    assert "betas" not in call
+
+
+def test_declined_request_is_logged_and_skipped(acme):
+    client = FakeClient([GOOD_A], stop_reason="refusal")
+    client.response.stop_details = SimpleNamespace(category="cyber")
+    checked, log = draft_account(acme, use_llm=True, client=client)
+    assert len(client.calls) == 1  # not retried
     assert all(d.writer == "template" for d, _ in checked)
-    assert log
+    assert log == ["Claude declined the request (category: cyber); skipped the Claude "
+                   "writer for this account and used template drafts."]

@@ -4,41 +4,43 @@ Drafts for a person to review and edit. This tool never sends anything.
 
 ## Email A
 
-_QA: PASS | 56 words | signals: roles, team-count, ats | writer: claude-sonnet-5-5_
+_QA: PASS | 63 words | signals: roles, team-count, ats | writer: claude-sonnet-5-5_
 
 **Subject:** 49 open roles on Ashby
 
-Writer has 49 open roles on its Ashby job board, across 6 teams. Screening applicants against the criteria for each role takes recruiter time. Our software does that screening and books interviews with the applicants who match. Would it be useful to see how it could work alongside Ashby?
+Writer has 49 postings on its public Ashby job board, spread across 6 teams. Screening that many applicant pools against role criteria and scheduling interviews takes recruiter time. Our software screens applicants against the criteria you set and books the interviews. Would a short call be worth it to see whether it fits alongside Ashby?
 
+Regards,
 [Your name]
 
 ## Email B
 
-_QA: PASS | 73 words | signals: team-1, roles, ats | writer: template_
+_QA: PASS | 54 words | signals: loc-count, loc-1, loc-2, loc-3, loc-4 | writer: claude-sonnet-5-5_
 
-**Subject:** Delivery & customer success hiring at Writer
+**Subject:** Hiring across four locations
 
-16 of the 49 open roles at Writer are in Delivery & customer success. First screens for that many similar roles take a lot of recruiter time. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. How much of your screening happens inside Ashby today? Open to a short call to compare notes?
+Writer's postings list four locations: San Francisco with 19 roles, London with 14, New York City with 11 and Chicago with 5. Coordinating interviews across several offices can be slow. Our software screens applicants against role criteria and books the interviews. Would a short call be useful?
 
+Regards,
 [Your name]
 
 ## Email C
 
-_QA: PASS | 62 words | signals: news-1 | writer: template_
+_QA: PASS | 58 words | signals: team-1, team-2 | writer: claude-sonnet-5-5_
 
-**Subject:** Hiring plans at Writer
+**Subject:** Two teams, 16 roles each
 
-Your site says: "Generative AI startup WRITER raises $200M at a $1.9B valuation". News like that often comes with a hiring plan and a deadline. We make AI recruiting software that screens applicants against your criteria and books interviews, so recruiters spend their time on shortlisted people. If useful, I can send a short overview first.
+Writer has 16 open roles in Delivery & customer success and another 16 in Engineering, product & design. Those teams will want different criteria. Our software screens applicants against the criteria set for each role and books the interviews. Would you be open to a short call to see how it works?
 
+Regards,
 [Your name]
 
 ## LinkedIn note
 
-_QA: PASS | 31 words | signals: team-1, team-3 | writer: claude-sonnet-5-5_
+_QA: PASS | 30 words | signals: roles, team-count | writer: template_
 
-Writer has 16 open roles in Delivery & customer success and 10 in Sales. I sell software that screens applicants against role criteria and books interviews. Would a short chat be useful?
+Writer lists 49 open roles on its job board, across 6 teams. I work with talent teams on AI screening and interview scheduling. Glad to connect if that is useful.
 
 ## Writer log
 
-- Claude draft B failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: "Hiring across four locations Writer's postings list four locations: San Francisco, London, New York City and Chicago. With 19 roles in San Francisco and 14 in London, interview scheduling can add up. Our software screens applicants against role criteria and books interviews for those who match. Open to a short call to see if it fits?  [Your name]"
-- Claude draft C failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: "Screening applicants at Writer Writer's newsroom lists a $200M raise at a $1.9B valuation. Hiring at pace can mean a lot of applicants to review, and the Ashby board shows 49 open roles. Our software screens applicants against role criteria and books interviews. Would a short conversation be useful?  [Your name]"
+- Claude draft note failed QA (generic: the opening sentence does not use a research signal); used template draft. Rejected text: "Writer's newsroom lists a $200M raise at a $1.9B valuation. I sell AI recruiting software that screens applicants against role criteria and books interviews. With 49 open roles on Ashby, it may be relevant. Open to connecting?"
